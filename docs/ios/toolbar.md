@@ -332,7 +332,7 @@ struct RemovedMessageView: View {
 
 You can use confirmation dialogs to make sure users understand the consequences of taking a toolbar action before they continue.
 
-Use a single sentence to briefly give any extra context the user should know before continuing. 
+Use a single sentence to briefly give any extra context the user should know before continuing.
 
 If the user is leaving a transactional journey part way through, the confirmation dialog text could be one of the following:
 
@@ -342,7 +342,7 @@ If the user is leaving a transactional journey part way through, the confirmatio
 
 <img class="app-image--no-border" src="/assets/images/web-overlay/close-action-sheet.png" alt="Screenshot of a confirmation dialog appearing over a prescriptions journey with the text 'Your request will not be saved'.">
 
-If the user has selected to remove a message, the confirmation dialog text could be "You can restore this message at any time from your removed messages." 
+If the user has selected to remove a message, the confirmation dialog text could be "You can restore this message at any time from your removed messages."
 
 Users can cancel the action by selecting anywhere on the screen outside the confirmation dialog. They can continue by selecting the confirmation dialog button, which should always match with action they originally selected. For example, "Close" or "Remove".
 
