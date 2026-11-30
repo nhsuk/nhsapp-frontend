@@ -358,4 +358,4 @@ The `accessibilityHint` is optional and can be used to give VoiceOver users an i
 
 These toolbar items are not yet being used by the live NHS App, but several rounds of research have been done on them.
 
-The guidance on writing confirmation dialogs when users exit a service is based on research where we tried different content variations. We found the phrase 'Exit this service?' led some users to believe they were closing the whole app. The research was based on using the alert component to make sure users understood the consequences of an action, before we realised confirmation dialogs were a more typical and less intrusive way to do this.
+The guidance on writing confirmation dialogs when users exit a service is based on research where we tried different content variations. We found the phrase "Exit this service?" led some users to believe they were closing the whole app. The research was based on using the alert component to make sure users understood the consequences of an action, before we realised confirmation dialogs were a more typical and less intrusive way to do this.
