@@ -340,7 +340,7 @@ If the user is leaving a transactional journey part way through, the confirmatio
 - "Your appointment will not be booked."
 - "Your choices will not be saved."
 
-<img class="app-image--no-border" src="/assets/images/web-overlay/close-action-sheet.png" alt="Screenshot of a confirmation dialog appearing over a prescriptions journey with the text 'Your request will not be saved'.">
+![Screenshot of a confirmation dialog appearing over a prescriptions journey with the text 'Your request will not be saved'.](/assets/images/web-overlay/close-action-sheet.png)
 
 If the user has selected to remove a message, the confirmation dialog text could be "You can restore this message at any time from your removed messages."
 
