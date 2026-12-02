@@ -16,7 +16,7 @@ Use alerts when there is critical information users need to know before continui
 
 ## When not to use
 
-Do not use alerts to confirm actions that users have made from a [toolbar](/ios/toolbar) button. Instead, use the `confirmationTitle` option to present an action sheet.
+Do not use alerts to confirm actions that users have made from a toolbar button. Instead, use a confirmation dialog (`confirmationTitle`). See the [toolbar](/ios/toolbar) guidance for more details.
 
 Do not use alerts for common actions. Use them sparingly. The more often users encounter alerts, the less likely they are to pay attention to them. Alerts are intentionally disruptive, so using them too frequently will also make journeys harder and longer to complete.
 
@@ -49,12 +49,3 @@ Use the standard SwiftUI `.alert` function to present alerts:
 ## Research
 
 Alerts and variations of their content have been included in several research rounds.
-
-For alerts shown on leaving an overlay, some users expected the whole app would close when we tested the title "Exit this service?" with the button text "Exit". Understanding about what would happen next was improved when we tested:
-
-- a generic alternative that could be used for any journey ("Leave this area?" with the button text "Leave")
-- alternatives that were specific to particular journeys ("Close this request?" with the button "Close" for the request a repeat prescription journey, and "Close this booking?" for GP appointments)
-
-The difference in user understanding and expected behaviour between these generic and specific options was marginal, but there was a slight improvement when the content was specific. The vast majority of users no longer expected the app to close whether the content was generic or specific.
-
-Since this research, we've iterated our designs towards using action sheets instead of alerts when users leave an overlay.
