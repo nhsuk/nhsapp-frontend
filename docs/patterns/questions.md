@@ -26,6 +26,8 @@ Read more about [making sure you need each question](https://service-manual.nhs.
 
 ## How it works
 
+For iOS, use the [form layout](/ios/forms/).
+
 ### Start by asking 1 question per page
 
 Asking just 1 question per page helps users understand what you’re asking them to do, and to focus on the specific question.
