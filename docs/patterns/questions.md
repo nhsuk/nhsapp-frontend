@@ -20,7 +20,7 @@ The rest of this guidance applies to the iOS and Android app platforms only.
 
 Follow this pattern whenever you need to ask users a question.
 
-Wheverver possible, avoid asking for information that the NHS already holds. For instance, do not ask people their name or date of birth within the app.
+Wherever possible, avoid asking for information that the NHS already holds. For instance, do not ask people their name or date of birth within the app.
 
 Read more about [making sure you need each question](https://service-manual.nhs.uk/content/how-to-write-good-questions-for-forms/make-sure-you-need-each-question).
 
