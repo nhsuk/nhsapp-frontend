@@ -8,7 +8,7 @@ theme: Components
 
 Use alert dialogs to interrupt users with important information and check how they want to proceed.
 
-Dialogs are a standard Android component. This guidance is based on the <a href="https://m3.material.io/components/dialogs/guidelines#97ac3858-3932-4084-ae8e-73e42b7cb752">basic dialog</a> (specifically the <a href="https://developer.android.com/develop/ui/views/components/dialogs#AlertDialog">AlertDialog</a>). 
+Dialogs are a standard Android component. This guidance is based on the <a href="https://m3.material.io/components/dialogs/guidelines#97ac3858-3932-4084-ae8e-73e42b7cb752">basic dialog</a> (specifically the <a href="https://developer.android.com/develop/ui/views/components/dialogs#AlertDialog">AlertDialog</a>).
 
 ![Screenshot of 6 buttons: a green 'Primary' button, a white 'Secondary' button with a blue border, a red 'Warning' button, and a 'Tertiary' button with blue text only, followed by a white 'Reverse' button and a 'Outlined reverse' button with a white border on a blue background](/assets/images/android/alert-dialog.png)
 
@@ -21,7 +21,7 @@ Use alert dialogs when there is critical information users need to know before c
 
 ## When not to use
 
-Do not use dialogs for common actions. Use them sparingly. Users are less likely to pay attention to dialogs if they show often. 
+Do not use dialogs for common actions. Use them sparingly. Users are less likely to pay attention to dialogs if they show often.
 
 Dialogs are intentionally disruptive. Using them too frequently can make journeys harder and longer to complete.
 
@@ -31,7 +31,7 @@ Alert dialogs consist of:
 
 - a headline (optional)
 - a content area for body text
-- up to two actions 
+- up to two actions
 
 Headlines should be direct and concise. They should explain what users need to know or decide in no more than two lines. They are often best phrased as a question.
 
@@ -55,4 +55,4 @@ The affirmative confirmation dialog button which should always match with action
 
 ## Research
 
-We tested variations of confirmation dialog content in user research.  
+We tested variations of confirmation dialog content in user research.
