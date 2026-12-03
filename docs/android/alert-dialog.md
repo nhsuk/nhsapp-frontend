@@ -35,7 +35,7 @@ Alert dialogs consist of:
 
 Headlines should be direct and concise. They should explain what users need to know or decide in no more than two lines. They are often best phrased as a question.
 
-Titles are optional. Using a line of text in the content area may be enough. In the content area, use a full sentence with a full stop at the end.
+Headlines are optional. Using a line of text in the content area may be enough. In the content area, use a full sentence with a full stop at the end.
 
 Affirmative actions, which confirm the user wants to go ahead, should always be placed on the right-hand side. Cancelling actions, which dismiss the alert and stay on the current screen, should be placed on the left-hand side.
 
