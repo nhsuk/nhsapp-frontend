@@ -15,4 +15,6 @@ The Android section includes [styles](/android/styles/) for things like colour a
 
 Find out how to [install a test app from Google Play](/android/install-test-app/).
 
+Find out how to [prototype in code for Android](/android/prototyping/).
+
 Use the [NHS App patterns](/patterns/) alongside the Android guidance, and read about [accessibility in the Android app](/accessibility/android/).
