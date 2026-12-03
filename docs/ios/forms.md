@@ -58,4 +58,30 @@ var body: some View {
 }
 ```
 
+### Submitting a form
+
+If submitting the form takes time, such as saving to a server, show the submit button in a [loading state](/ios/buttons#loading-button).
+
+To stop users changing the form while it is being submitted, disable the form and put only the submit button into the loading state. The other buttons and inputs turn grey, and the submit button keeps its colours:
+
+![Screenshot of 2 'Notifications' forms side by side. On the left, the toggles, the green 'Save preferences' button and the 'Cancel' button are active. On the right, the toggles and 'Cancel' button are greyed out, and the green button shows a spinner and 'Saving'](/assets/images/ios/button-loading-form.png)
+
+```swift { .nhsuk-code--button }
+Form {
+    Toggle("Appointments", isOn: $appointments)
+    Toggle("Prescriptions", isOn: $prescriptions)
+}
+.formStyle(.nhsForm)
+.formActions {
+    Button("Save preferences") { save() }
+        .buttonStyle(.nhsPrimary)
+        .nhsButtonLoading(isSaving, title: "Saving")
+    Button("Cancel") { cancel() }
+        .buttonStyle(.nhsSecondary)
+}
+.disabled(isSaving)
+```
+
+Apply `.nhsButtonLoading()` to the submit button only. If you apply it to `.formActions` or another container, every NHS-styled button inside it will show the loading state.
+
 For full documentation, see [SwiftUI: Form](https://developer.apple.com/documentation/SwiftUI/Form) on the Apple developer documentation website.
