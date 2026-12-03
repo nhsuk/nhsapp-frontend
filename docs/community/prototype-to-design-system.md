@@ -21,6 +21,13 @@ You can talk to us, the NHS App design system team, at any step. Ask questions i
 
 Explore and test the idea with users. Use design system components where possible.
 
+Find out how to prototype for:
+
+- [web, using the NHS App prototype](/web/get-started/nhsapp-prototype/)
+- [iOS, using Swift and SwiftUI](/ios/prototyping/)
+
+We do not have Android prototyping guidance yet. Ask in the [#nhsapp-design-system](https://nhsdigitalcorporate.enterprise.slack.com/archives/C06GY1LRP19) Slack channel or at the [native design and research office hours](https://nhsd-confluence.digital.nhs.uk/spaces/NO/pages/1555603192/Native+Design+and+Research+Office+Hours+Calendar) if you need help.
+
 Share your progress with other teams, for example in Slack, huddles or office hours.
 
 ### 2. Record what you've learned
@@ -55,7 +62,7 @@ We agree with you who will build it and when. This depends on how urgently your 
 
 ### 5. Build and document it
 
-Developers write the code. Designers write the usage guidance for the design system website. Both go into pull requests linked to the issue.
+Whoever is building it writes the code and the usage guidance for the design system website. Both go into pull requests linked to the issue. Find out how to [propose a content change to this website](/community/propose-change/).
 
 [Check accessibility](/accessibility/) as you go, including text resizing, screen readers and dark mode.
 
@@ -63,7 +70,7 @@ Developers write the code. Designers write the usage guidance for the design sys
 
 We review the pull requests, merge them and release the update for all teams.
 
-We tell teams about the release in Slack and in the release notes. If your team built a draft version, switch to the released component.
+We tell teams about the release in Slack and in the version history for [web](/web/version-history/) and [iOS](/ios/version-history/). If your team built a draft version, switch to the released component.
 
 ## Get help
 
