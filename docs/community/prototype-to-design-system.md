@@ -26,7 +26,7 @@ Find out how to prototype for:
 - [web, using the NHS App prototype](/web/get-started/nhsapp-prototype/)
 - [iOS, using Swift and SwiftUI](/ios/prototyping/)
 
-We do not have Android prototyping guidance yet. Ask in the [#nhsapp-design-system](https://nhsdigitalcorporate.enterprise.slack.com/archives/C06GY1LRP19) Slack channel or at the [native design and research office hours](https://nhsd-confluence.digital.nhs.uk/spaces/NO/pages/1555603192/Native+Design+and+Research+Office+Hours+Calendar) if you need help.
+We do not have Android prototyping guidance yet. Talk to us if you need help.
 
 Share your progress with other teams, for example in Slack, huddles or office hours.
 
