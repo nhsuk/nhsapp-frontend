@@ -1,8 +1,9 @@
 ---
-layout: layouts/ios.njk
+layout: layouts/docs.njk
 title: Toolbar
-tags:
-  - iosComponents
+section: iOS
+subsection: Components
+theme: Components
 ---
 
 Toolbars are a standard iOS component. See [Toolbars in the Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/toolbars).
@@ -329,9 +330,21 @@ struct RemovedMessageView: View {
 
 ## Writing confirmation dialogs
 
-You can use confirmation dialogs to make sure users understand the consequences of an action, and to give them a chance to cancel before they continue.
+You can use confirmation dialogs to make sure users understand the consequences of taking a toolbar action before they continue.
 
-The text should be a single sentence. It should give any important extra context in a brief and direct way.
+Use a single sentence to briefly give any extra context the user should know before continuing.
+
+If the user is leaving a transactional journey part way through, the confirmation dialog text could be one of the following:
+
+- "Your request will not be saved."
+- "Your appointment will not be booked."
+- "Your choices will not be saved."
+
+![Screenshot of a confirmation dialog appearing over a prescriptions journey with the text 'Your request will not be saved'.](/assets/images/web-overlay/close-action-sheet.png)
+
+If the user has selected to remove a message, the confirmation dialog text could be "You can restore this message at any time from your removed messages."
+
+Users can cancel the action by selecting anywhere on the screen outside the confirmation dialog. They can continue by selecting the confirmation dialog button, which should always match with action they originally selected. For example, "Close" or "Remove".
 
 ## Accessibility
 
@@ -344,3 +357,5 @@ The `accessibilityHint` is optional and can be used to give VoiceOver users an i
 ## Research
 
 These toolbar items are not yet being used by the live NHS App, but several rounds of research have been done on them.
+
+The guidance on writing confirmation dialogs when users exit a service is based on research where we tried different content variations. We found the phrase "Exit this service?" led some users to believe they were closing the whole app. The research was based on using the alert component to make sure users understood the consequences of an action, before we realised confirmation dialogs were a more typical and less intrusive way to do this.

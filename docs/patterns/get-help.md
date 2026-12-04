@@ -1,10 +1,13 @@
 ---
-layout: layouts/pattern.njk
+layout: layouts/docs.njk
 title: Get help while using the NHS App 
 description: Use the app help button to let users access help information while they use the NHS App.  
 backlogID: 447
-tags:
-  - helpUsers
+section: Patterns
+subsection: Patterns
+theme: Help users to
+themeOrder: 3
+sectionCaption: Help users to
 ---
 
 This helps users overcome problems they experience in the app without having to contact their GP or the app support team.
@@ -13,9 +16,9 @@ This helps users overcome problems they experience in the app without having to 
 
 ## When to use
 
-The button is part of the [top navigation]([../components/top-navigation) menu. It can be accessed from almost every screen of the app.
+The button is part of the [top navigation](/components/top-navigation/) menu. It can be accessed from almost every screen of the app.
 
-When a user is accessing NHS App services through a web browser, the help button is part of the persistent [header (web)](../components/header-web) menu.
+When a user is accessing NHS App services through a web browser, the help button is part of the persistent [header (web)](/web/components/header/) menu.
 
 ## How to use
 
