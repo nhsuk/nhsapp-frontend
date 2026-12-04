@@ -24,7 +24,7 @@ To build a prototype for the native Android app, you will need:
 
 ## Creating a new prototype
 
-You can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template. This creates an app that uses Jetpack Compose. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
+You can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template (not ‘Empty Views Activity’). This creates an app that uses Jetpack Compose. Set ‘Minimum SDK’ to API 26 (Android 8.0) or higher, because the design system needs it. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
 
 Alternatively, you can begin by cloning the [NHS App Android prototype](https://github.com/NHSDigital/nhsapp-prototype-native-android) from GitHub. This already has the design system added, and contains the home screen, bottom navigation and some example screens to get you started.
 
