@@ -8,7 +8,7 @@ theme: Components
 
 Switches let users turn a single option on or off. They are built on the [Material 3 switch](https://m3.material.io/components/switch).
 
-Use a switch for a setting that takes effect straight away, without a separate save step. If the user confirms their choice later, for example by submitting a form, use a checkbox instead. If users need to choose one answer from a small list, use radio buttons.
+Use a switch for a setting that takes effect straight away, without a separate save step. If the user confirms their choice later, for example by submitting a form, use a checkbox instead. If users need to choose one answer from a small list, use [radio buttons](/android/radios/).
 
 ![Screenshot of 2 switches in a white card: a switch labelled 'On' with a blue track and a tick on the thumb, and a switch labelled 'Off' with a grey track and a dash on the thumb](/assets/images/android/switch.png)
 
