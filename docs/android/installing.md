@@ -21,16 +21,7 @@ You’ll need:
 
 - [Android Studio](https://developer.android.com/studio)
 - a [GitHub](https://github.com) account with access to the Android design system repo, which is currently private
-- an app that uses Jetpack Compose, with a minimum SDK of 26 (Android 8.0) or higher and a compile SDK of 37 – if you do not have one yet, follow the steps for [creating an app](#creating-an-app)
-
-## Creating an app
-
-If you do not have an app yet, create one in Android Studio:
-
-1. Go to ‘File’, then ‘New’, then ‘New Project’.
-2. Under ‘Phone and Tablet’, choose ‘Empty Activity’, then select ‘Next’. Do not choose ‘Empty Views Activity’, because it does not use Jetpack Compose.
-3. For ‘Minimum SDK’, choose ‘API 26 (“Oreo”; Android 8.0)’ or higher.
-4. Select ‘Finish’.
+- an app that uses Jetpack Compose, with a minimum SDK of 26 (Android 8.0) or higher and a compile SDK of 37
 
 ## Building the library file
 
@@ -60,8 +51,8 @@ When it has finished, the library file will be at `designsystem/build/outputs/aa
 1. In your app’s project in Android Studio, open the menu at the top of the ‘Project’ tool window, which usually says ‘Android’, and change it to ‘Project’. The ‘Android’ view hides the `libs` folder.
 2. If there’s no `libs` folder inside the `app` folder, right-click the `app` folder, then choose ‘New’, then ‘Directory’, and name it `libs`. This is an ordinary folder. It should be directly inside `app`, next to `build.gradle.kts`, not inside `src`.
 3. Copy `designsystem-release.aar` from the design system project, then right-click the `libs` folder and choose ‘Paste’. You can also drag the file into the folder.
-4. Rename the file to `designsystem.aar`. To do this, right-click it, then choose ‘Refactor’, then ‘Rename’. The file should now be at `app/libs/designsystem.aar`.
-5. Open your app’s `gradle/libs.versions.toml` file. This is your app’s version catalog, which lists the libraries your app uses and their versions. Add these lines to the `[versions]` and `[libraries]` sections. If the file already has an entry with the same name, do not add it again – just check its version.
+4. Rename the file to `designsystem.aar`. 
+5. Open your app’s `gradle/libs.versions.toml` file and add the lines listed below to the `[versions]` and `[libraries]` sections. If the file already has an entry with the same name, do not add it again – just check its version.
 
 ```toml { .nhsuk-code--button }
 [versions]
