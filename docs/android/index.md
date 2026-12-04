@@ -13,6 +13,8 @@ The Android section includes [styles](/android/styles/) for things like colour a
 
 ## Get started
 
+Find out how to [add the design system to your app](/android/installing/).
+
 Find out how to [install a test app from Google Play](/android/install-test-app/).
 
 Find out how to [prototype in code for Android](/android/prototyping/).

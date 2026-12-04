@@ -22,21 +22,9 @@ To build a prototype for the native Android app, you will need:
 - a [GitHub](https://github.com) account
 - access to an Android phone or tablet to test on (you can use the Android emulator but testing on real hardware is recommended)
 
-<!-- TODO: The Android prototype and design system repositories are currently private to NHSDigital. Confirm how people request access, and add a line here about it. -->
-
 ## Creating a new prototype
 
-You can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template. This creates an app that uses Jetpack Compose.
-
-To use the NHS Android design system, add the design system library file (`designsystem.aar`) to your project’s `app/libs` folder, then add it as a dependency in `app/build.gradle.kts`:
-
-```kotlin { .nhsuk-code--button }
-dependencies {
-    implementation(files("libs/designsystem.aar"))
-}
-```
-
-<!-- TODO: The design system is not yet published as a package (for example to Maven Central or GitHub Packages). Confirm where people should get designsystem.aar from, and replace this section with a link to an "Adding the design system" page (the Android equivalent of /ios/installing/) once it is published. -->
+You can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template. This creates an app that uses Jetpack Compose. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
 
 Alternatively, you can begin by cloning the [NHS App Android prototype](https://github.com/NHSDigital/nhsapp-prototype-native-android) from GitHub. This already has the design system added, and contains the home screen, bottom navigation and some example screens to get you started.
 
