@@ -8,7 +8,7 @@ theme: Components
 
 Use radios when users need to choose 1 answer from a list.
 
-![Screenshot of a screen titled 'When are you next due to take your medicine?' with 4 radio options. 'In 6 to 12 hours' is selected and shows a filled blue radio. The other options are 'In less than 6 hours', 'More than 12 hours' and 'I’m not sure'. A green 'Continue' button is at the bottom of the screen.](/assets/images/android/radio-full-page.png)
+![Screenshot of a screen titled 'When are you next due to take your medicine?' with 4 radio options in a white card. 'In 6 to 12 hours' is selected and shows a filled blue radio. The other options are 'In less than 6 hours', 'More than 12 hours' and 'I’m not sure'. A green 'Continue' button is at the bottom of the screen.](/assets/images/android/radio-full-page.png)
 
 Radios work in the same way as [radios on the web](https://service-manual.nhs.uk/design-system/components/radios). The iOS equivalent is the [picker](/ios/picker).
 
@@ -37,7 +37,7 @@ There is 1 style, which is applied automatically.
 
 The whole row can be tapped, not just the radio. Each row is at least 48dp high. When the selected option changes, the phone gives a short haptic confirmation.
 
-Each row includes 16dp padding at the start, so a group lines up with other content on the screen without extra padding.
+Each row includes 16dp padding at the start. In a white card, this sets the options in from the edge of the card.
 
 ## How to use
 
@@ -50,6 +50,8 @@ Pass the list of `options`, the `selected` option (or `null` if nothing has been
 ### If you're asking 1 question on the screen
 
 If a question and its options take up the whole screen, use the question as the screen title. `NHSLargeTopAppBarScaffold` shows the title as a heading, so TalkBack users hear the question before the options.
+
+Place the group inside an `NHSListSection` to show the options in a white card. This is how radios should appear on form pages, and matches how [switches](/android/switch/) and list items are shown. Pass the whole `NHSRadioGroup` as a single item, so TalkBack still reads the options as one group.
 
 Do not select an option by default. This makes sure users actively choose an answer.
 
@@ -76,12 +78,20 @@ NHSLargeTopAppBarScaffold(
         )
     }
 ) { padding ->
-    NHSRadioGroup(
-        options = options,
-        selected = selected,
-        onSelect = { selected = it },
-        modifier = Modifier.padding(padding)
-    ) { it }
+    NHSListSection(
+        content = listOf(
+            {
+                NHSRadioGroup(
+                    options = options,
+                    selected = selected,
+                    onSelect = { selected = it }
+                ) { it }
+            }
+        ),
+        modifier = Modifier
+            .padding(padding)
+            .padding(horizontal = 16.dp)
+    )
 }
 ```
 
