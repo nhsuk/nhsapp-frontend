@@ -44,7 +44,7 @@ git checkout v0.1.0
 
 On Windows, use `gradlew.bat :designsystem:assembleRelease` instead.
 
-When it has finished, the library file will be at `designsystem/build/outputs/aar/designsystem-release.aar`.
+When it has finished, the library file will be at `designsystem/build/outputs/aar/designsystem-release.aar`. Android Studio’s ‘Android’ view hides the `build` folder, so to see it, open the menu at the top of the ‘Project’ tool window and change it from ‘Android’ to ‘Project’. To find the file on your computer, right-click it, then choose ‘Open In’, then ‘Finder’ (or ‘Explorer’ on Windows).
 
 ## Adding the library to your app
 
