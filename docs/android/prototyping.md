@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Prototyping
-order: 2
+order: 1
 section: Android
 subsection: Get started
 theme: Get started

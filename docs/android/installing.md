@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Adding the design system
-order: 1
+order: 2
 section: Android
 subsection: Get started
 theme: Get started
@@ -36,7 +36,7 @@ In Android Studio:
 git checkout v0.1.0
 ```
 
-6. Build the library file:
+5. Build the library file:
 
 ```bash { .nhsuk-code--button }
 ./gradlew :designsystem:assembleRelease
@@ -48,9 +48,12 @@ When it has finished, the library file will be at `designsystem/build/outputs/aa
 
 ## Adding the library to your app
 
-1. Copy `designsystem-release.aar` into your app’s `app/libs` folder (create the folder if it does not exist) and rename it to `designsystem.aar`.
-2. Open your app’s `app/build.gradle.kts` file and add the library to the `dependencies` block.
-3. Add the libraries that the design system uses. These are not included in the library file, so your app needs to add them too. Some of them may already be in your app.
+1. In your app’s project in Android Studio, open the menu at the top of the ‘Project’ tool window, which usually says ‘Android’, and change it to ‘Project’. The ‘Android’ view hides the `libs` folder.
+2. If there’s no `libs` folder inside the `app` folder, right-click the `app` folder, then choose ‘New’, then ‘Directory’, and name it `libs`. This is an ordinary folder. It should be directly inside `app`, next to `build.gradle.kts`, not inside `src`.
+3. Copy `designsystem-release.aar` from the design system project, then right-click the `libs` folder and choose ‘Paste’. You can also drag the file into the folder.
+4. Rename the file to `designsystem.aar`. To do this, right-click it, then choose ‘Refactor’, then ‘Rename’. The file should now be at `app/libs/designsystem.aar`.
+5. Open your app’s `app/build.gradle.kts` file and add the library to the `dependencies` block.
+6. Add the libraries that the design system uses. These are not included in the library file, so your app needs to add them too. Some of them may already be in your app.
 
 Your `dependencies` block should include:
 
@@ -79,6 +82,8 @@ dependencies {
 These versions are for design system version 0.1.0. If you build a different version, check the `dependencies` block in `designsystem/build.gradle.kts` and the versions in `gradle/libs.versions.toml` in the design system repository.
 
 Then go to ‘File’ and select ‘Sync Project with Gradle Files’.
+
+If the sync fails with an error that starts ‘Null extracted folder for artifact’, Android Studio cannot find the library file. Check that the file is at `app/libs/designsystem.aar`, is called exactly `designsystem.aar` (not `designsystem-release.aar`), and is not inside `src`, then sync again.
 
 After you’ve added the library, there’s one more thing to do so your app uses the NHS colours, fonts and shapes. Wrap your app’s content in `NHSAppTheme`, for example in `MainActivity.kt`:
 
