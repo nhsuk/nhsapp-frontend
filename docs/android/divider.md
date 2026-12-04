@@ -1,5 +1,5 @@
 ---
-layout: layouts/android.njk
+layout: layouts/docs.njk
 title: Divider
 tags:
   - androidStyles
