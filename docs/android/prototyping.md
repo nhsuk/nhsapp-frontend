@@ -24,19 +24,17 @@ To build a prototype for the native Android app, you will need:
 
 ## Creating a new prototype
 
-You can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template (not ‘Empty Views Activity’). This creates an app that uses Jetpack Compose. Set ‘Minimum SDK’ to API 26 (Android 8.0) or higher, because the design system needs it. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
-
-Alternatively, you can begin by cloning the [NHS App Android prototype](https://github.com/NHSDigital/nhsapp-prototype-native-android) from GitHub. This already has the design system added, and contains the home screen, bottom navigation and some example screens to get you started.
+You can begin by cloning the [NHS App Android prototype](https://github.com/NHSDigital/nhsapp-prototype-native-android) from GitHub. This already has the design system added, and contains the home screen, bottom navigation and some example screens to get you started.
 
 To clone it in Android Studio, go to ‘File’, then ‘New’, then ‘Project from Version Control’, and paste the repository’s URL.
 
-<!-- TODO: iOS links to a separate, minimal example app to use as a template (native-nhsapp-ios-prototype-example). Decide whether we want an equivalent minimal Android example, or whether the full prototype is the right starting point. -->
+Alternatively, you can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template (not ‘Empty Views Activity’). This creates an app that uses Jetpack Compose. Set ‘Minimum SDK’ to API 26 (Android 8.0) or higher, because the design system needs it. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
 
 ## Adding screens
 
 Prototype new screens by creating a new Kotlin file for each one, named after what it does, for example `FindAPharmacy.kt`.
 
-To create a new Kotlin file in Android Studio, right-click the package you want to add it to in the ‘Project’ panel, then choose ‘New’, then ‘Kotlin Class/File’, and choose ‘File’.
+To create a new Kotlin file in Android Studio, right-click the folder you want to add it to in the ‘Project’ panel, then choose ‘New’, then ‘Kotlin Class/File’, and choose ‘File’.
 
 In the file, add a function marked `@Composable` for the screen, and a function marked `@Preview` so you can preview the screen in Android Studio as you edit it. Wrap the preview in `NHSAppTheme` so it uses the NHS colours and typography.
 
