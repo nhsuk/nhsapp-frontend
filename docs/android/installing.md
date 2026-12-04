@@ -43,7 +43,7 @@ git checkout v0.1.0
 ./gradlew :designsystem:assembleRelease
 ```
 
-   On Windows, use `gradlew.bat :designsystem:assembleRelease` instead.
+On Windows, use `gradlew.bat :designsystem:assembleRelease` instead.
 
 When it has finished, the library file will be at `designsystem/build/outputs/aar/designsystem-release.aar`.
 
