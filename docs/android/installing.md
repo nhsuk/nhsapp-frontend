@@ -33,15 +33,15 @@ In Android Studio:
 4. Select ‘Clone’, then open the project when it has downloaded.
 5. Open the ‘Terminal’ tool window, and switch to the latest release, for example version 0.1.0:
 
-   ```bash { .nhsuk-code--button }
-   git checkout v0.1.0
-   ```
+```bash { .nhsuk-code--button }
+git checkout v0.1.0
+```
 
 6. Build the library file:
 
-   ```bash { .nhsuk-code--button }
-   ./gradlew :designsystem:assembleRelease
-   ```
+```bash { .nhsuk-code--button }
+./gradlew :designsystem:assembleRelease
+```
 
    On Windows, use `gradlew.bat :designsystem:assembleRelease` instead.
 
@@ -110,10 +110,10 @@ To do this:
 1. Open the design system project in Android Studio.
 2. In the ‘Terminal’ tool window, get the latest changes and switch to the new release, for example:
 
-   ```bash { .nhsuk-code--button }
-   git fetch --tags
-   git checkout v0.2.0
-   ```
+```bash { .nhsuk-code--button }
+git fetch --tags
+git checkout v0.2.0
+```
 
 3. Build the library file again, and replace `app/libs/designsystem.aar` in your app with the new `designsystem-release.aar`.
 4. Check whether the design system’s dependencies have changed, and update your app’s `dependencies` block to match.
