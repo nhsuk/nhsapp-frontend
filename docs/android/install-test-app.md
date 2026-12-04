@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Installing a test app from Google Play
-order: 1
+order: 3
 section: Android
 subsection: Get started
 theme: Get started
