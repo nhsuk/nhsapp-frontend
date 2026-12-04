@@ -1,8 +1,9 @@
 ---
 layout: layouts/docs.njk
 title: Divider
-tags:
-  - androidStyles
+section: Android
+subsection: Styles
+theme: Styles
 ---
 
 Use a divider to visually separate related items or sections of content.
