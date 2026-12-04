@@ -151,11 +151,27 @@ VStack(spacing: 12) {
 .buttonStyle(.nhsSecondary)
 ```
 
+### Disabled buttons
+
+![A disabled grey Continue button](/assets/images/ios/button-disabled.png)
+
+Buttons are set as disabled when users need to [answer a question](/patterns/questions) before they can continue.
+
+Disabled buttons appear grey, but remain in the accessibility tree and are announced as dimmed by VoiceOver so that users know the action exists even when it is not available.
+
+For example, update `hasAnswered` when the user answers the question:
+
+```swift { .nhsuk-code--button }
+@State private var hasAnswered = false
+
+Button("Continue") { }
+    .buttonStyle(.nhsPrimary)
+    .disabled(!hasAnswered)
+```
+
 ## Accessibility
 
 This component supports Dynamic Type, Dark Mode and VoiceOver.
-
-Disabled buttons fade visually but remain in the accessibility tree, so VoiceOver users know the action exists even when it is not available.
 
 ## Research
 

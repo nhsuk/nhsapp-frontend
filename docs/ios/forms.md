@@ -6,9 +6,9 @@ subsection: Layouts
 theme: Layouts
 ---
 
-Form views let users answer questions or change settings.
+Form views let users answer [questions](/patterns/questions/) or change settings.
 
-![Screenshot showing a title 'Do you have any of these health conditions?' with off toggles for Asthma, Diabetes, Hay fever, High blood pressure and Sleep apnoea, and a Continue button at the bottom of the screen](/assets/images/ios/form.png)
+![A form asking how to be contacted, with Email and Text message selected, Phone off, and a Continue button at the bottom. Back and Close buttons appear at the top.](/assets/images/ios/form.png)
 
 ## When to use
 
@@ -26,25 +26,23 @@ Use a standard SwiftUI `Form` and apply styling by adding a `formStyle(.nhsForm)
 
 Add a `formActions { }` modifier to contain the primary button. This will pin it to the bottom of the screen, with the content scrolling beneath it.
 
+If an answer is required, disable the Continue button until one has been given.
+
 This example shows a form with some toggles:
 
 ```swift { .nhsuk-code--button }
-@State private var hasAsthma = false
-@State private var hasDiabetes = false
-@State private var hasHayFever = false
-@State private var hasHighBloodPressure = false
-@State private var hasSleepApnoea = false
+@State private var email = false
+@State private var phone = false
+@State private var textMessage = false
 
 var body: some View {
     Form {
-        Title("Do you have any of these health conditions?")
+        Title("How do you want to be contacted about this?")
 
         Section {
-            Toggle("Asthma", isOn: $hasAsthma)
-            Toggle("Diabetes", isOn: $hasDiabetes)
-            Toggle("Hay fever", isOn: $hasHayFever)
-            Toggle("High blood pressure", isOn: $hasHighBloodPressure)
-            Toggle("Sleep apnoea", isOn: $hasSleepApnoea)
+            Toggle("Email", isOn: $email)
+            Toggle("Phone", isOn: $phone)
+            Toggle("Text message", isOn: $textMessage)
         }
         .nhsSectionStyle()
     }
@@ -54,6 +52,7 @@ var body: some View {
             // Action would go here
         }
         .buttonStyle(.nhsPrimary)
+        .disabled(!email && !phone && !textMessage)
     }
 }
 ```
