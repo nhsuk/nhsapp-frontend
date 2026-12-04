@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="580" viewBox="0 0 640 580" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
+<title>Selecting Booking tips from your GP opens a sheet over the current screen</title>
+<g transform="translate(20 20)">
+<clipPath id="clip-s1">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-s1)">
+<circle cx="228" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 35 L233 45 M233 35 L223 45" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="88" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">Check for available GP</text>
+<text x="20" y="110" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">appointments</text>
+<text x="20" y="136" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Use this service to book available</text>
+<text x="20" y="150" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">appointments at your GP surgery.</text>
+<line x1="20" y1="168" x2="240" y2="168" stroke="#aeb7bd" stroke-width="1.5"/>
+<circle cx="27" cy="190" r="6" fill="none" stroke="#005eb8" stroke-width="1.6"/>
+<line x1="27" y1="188" x2="27" y2="193" stroke="#005eb8" stroke-width="1.6"/>
+<circle cx="27" cy="186" r="0.9" fill="#005eb8"/>
+<text x="40" y="194" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">Booking tips from your GP</text>
+<path d="M27 210 L33.5 221 L20.5 221 Z" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="27" y1="214" x2="27" y2="217.5" stroke="#005eb8" stroke-width="1.4"/>
+<text x="40" y="220" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">For urgent medical advice</text>
+<rect x="20" y="482" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="503.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Start now</text>
+<circle cx="40" cy="190" r="12" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<line x1="296" y1="290.0" x2="334" y2="290.0" stroke="#212b32" stroke-width="3" stroke-linecap="round"/>
+<path d="M332 282.0 L344 290.0 L332 298.0 Z" fill="#212b32"/>
+<g transform="translate(360 20)">
+<clipPath id="clip-s2">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-s2)">
+<circle cx="228" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 35 L233 45 M233 35 L223 45" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="88" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">Check for available GP</text>
+<text x="20" y="110" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">appointments</text>
+<text x="20" y="136" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Use this service to book available</text>
+<text x="20" y="150" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">appointments at your GP surgery.</text>
+<line x1="20" y1="168" x2="240" y2="168" stroke="#aeb7bd" stroke-width="1.5"/>
+<circle cx="27" cy="190" r="6" fill="none" stroke="#005eb8" stroke-width="1.6"/>
+<line x1="27" y1="188" x2="27" y2="193" stroke="#005eb8" stroke-width="1.6"/>
+<circle cx="27" cy="186" r="0.9" fill="#005eb8"/>
+<text x="40" y="194" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">Booking tips from your GP</text>
+<path d="M27 210 L33.5 221 L20.5 221 Z" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="27" y1="214" x2="27" y2="217.5" stroke="#005eb8" stroke-width="1.4"/>
+<text x="40" y="220" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">For urgent medical advice</text>
+<rect x="20" y="482" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="503.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Start now</text>
+<rect width="260" height="540" fill="#212b32" fill-opacity="0.4"/>
+<path d="M0 266 Q0 250 16 250 L244 250 Q260 250 260 266 L260 540 L0 540 Z" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<rect x="112.0" y="257" width="36" height="5" rx="2.5" fill="#aeb7bd"/>
+<circle cx="228" cy="282" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 277 L233 287 M233 277 L223 287" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="288" font-size="16" font-weight="bold" fill="#212b32" text-anchor="start">Booking tips from</text>
+<text x="20" y="307" font-size="16" font-weight="bold" fill="#212b32" text-anchor="start">your GP</text>
+<rect x="20" y="320" width="210" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="333" width="190" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="346" width="200" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="359" width="120" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="382" width="205" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="395" width="180" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="408" width="150" height="6" rx="3" fill="#c7cdd1"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+</svg>

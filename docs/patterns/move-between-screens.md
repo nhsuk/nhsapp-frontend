@@ -36,11 +36,11 @@ Use this guidance alongside:
 
 There are 3 main ways to present screens in the native NHS App.
 
-| Pattern | Use it to | iOS | Android |
-| --- | --- | --- | --- |
-| [Hierarchical navigation](#hierarchical-navigation) | move through the structure of the app and into more detail | Push navigation | Navigating to a destination |
-| [Full-screen presentation](#full-screen-presentations) | focus on a distinct task or piece of content | Full-screen cover | Full-screen dialog or a separate navigation flow |
-| [Sheet](#sheets) | show related information or actions over the current screen | Sheet (half or full height) | Modal bottom sheet |
+| Pattern                                                | Use it to                                                   | iOS                         | Android                                          |
+| ------------------------------------------------------ | ----------------------------------------------------------- | --------------------------- | ------------------------------------------------ |
+| [Hierarchical navigation](#hierarchical-navigation)    | move through the structure of the app and into more detail  | Push navigation             | Navigating to a destination                      |
+| [Full-screen presentation](#full-screen-presentations) | focus on a distinct task or piece of content                | Full-screen cover           | Full-screen dialog or a separate navigation flow |
+| [Sheet](#sheets)                                       | show related information or actions over the current screen | Sheet (half or full height) | Modal bottom sheet                               |
 
 Choose which to use based on what the user is trying to do and how the screen relates to their current journey.
 

@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1230" viewBox="0 0 980 1230" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
+<title>Booking a GP appointment using hierarchical navigation, a full-screen presentation and a sheet</title>
+<g transform="translate(20 60)">
+<clipPath id="clip-t0">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t0)">
+<rect x="20" y="28" width="54" height="22" fill="#005eb8"/>
+<text x="47" y="45" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" font-style="italic">NHS</text>
+<circle cx="228" cy="39" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<rect x="221" y="34" width="14" height="10" fill="none" stroke="#005eb8" stroke-width="2"/>
+<path d="M221 34 L228 40 L235 34" fill="none" stroke="#005eb8" stroke-width="2"/>
+<circle cx="238" cy="29" r="6" fill="#d5281b"/>
+<text x="238" y="32" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<rect x="20" y="66" width="220" height="48" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="42" cy="90" r="12" fill="#dbe6f3"/>
+<circle cx="42" cy="86" r="4" fill="#005eb8"/>
+<path d="M35 97 Q42 89 49 97 Z" fill="#005eb8"/>
+<text x="62" y="87" font-size="11" font-weight="bold" fill="#212b32" text-anchor="start">Jasmine Patel-Jones</text>
+<text x="62" y="101" font-size="9" font-weight="normal" fill="#4c6272" text-anchor="start">NHS number: 485 777 345</text>
+<path d="M223.5 85.5 L228 90 L223.5 94.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="126" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="42" cy="148" r="13" fill="#dbe6f3"/>
+<rect x="33" y="144" width="13" height="7" rx="3.5" transform="rotate(-40 39.5 147.5)" fill="#005eb8"/>
+<circle cx="47" cy="152" r="4" fill="#005eb8"/>
+<text x="30" y="182" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Prescriptions</text>
+<path d="M113.5 174.5 L118 179 L113.5 183.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="134" y="126" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="156" cy="148" r="13" fill="#dbe6f3"/>
+<rect x="149" y="142" width="14" height="13" rx="1.5" fill="none" stroke="#005eb8" stroke-width="2.5"/>
+<rect x="149" y="142" width="14" height="4" fill="#005eb8"/>
+<line x1="154" y1="139" x2="154" y2="144" stroke="#005eb8" stroke-width="2.5"/>
+<line x1="162" y1="139" x2="162" y2="144" stroke="#005eb8" stroke-width="2.5"/>
+<text x="144" y="182" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Appointments</text>
+<path d="M227.5 174.5 L232 179 L227.5 183.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="202" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="42" cy="224" r="13" fill="#dbe6f3"/>
+<rect x="36" y="217" width="5" height="14" rx="2" fill="#005eb8"/>
+<rect x="43" y="217" width="5" height="14" rx="2" fill="#005eb8"/>
+<text x="30" y="258" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Test results</text>
+<path d="M113.5 250.5 L118 255 L113.5 259.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="134" y="202" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="156" cy="224" r="13" fill="#dbe6f3"/>
+<line x1="149" y1="231" x2="163" y2="217" stroke="#005eb8" stroke-width="4" stroke-linecap="round"/>
+<text x="144" y="258" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Vaccinations</text>
+<path d="M227.5 250.5 L232 255 L227.5 259.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="278" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="42" cy="300" r="13" fill="#dbe6f3"/>
+<path d="M42 307 L35 300 A3.8 3.8 0 0 1 42 296 A3.8 3.8 0 0 1 49 300 Z" fill="#005eb8"/>
+<text x="30" y="334" font-size="9.5" font-weight="normal" fill="#212b32" text-anchor="start">Health conditions</text>
+<path d="M113.5 326.5 L118 331 L113.5 335.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="134" y="278" width="106" height="68" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="156" cy="300" r="13" fill="#dbe6f3"/>
+<path d="M151 293 L158 293 L162 297 L162 307 L151 307 Z" fill="#005eb8"/>
+<text x="144" y="334" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Documents</text>
+<path d="M227.5 326.5 L232 331 L227.5 335.5" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="370" font-size="10" font-weight="bold" fill="#212b32" text-anchor="start">NHS information and support</text>
+<rect x="20" y="380" width="220" height="96" rx="4" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<text x="32" y="400" font-size="10" font-weight="normal" fill="#005eb8" text-anchor="start">Check your symptoms using 111 online</text>
+<line x1="32" y1="412" x2="228" y2="412" stroke="#212b32" stroke-width="2"/>
+<text x="32" y="432" font-size="10" font-weight="normal" fill="#005eb8" text-anchor="start">Health A to Z</text>
+<line x1="32" y1="444" x2="228" y2="444" stroke="#212b32" stroke-width="2"/>
+<text x="32" y="464" font-size="10" font-weight="normal" fill="#005eb8" text-anchor="start">Find services near you</text>
+<circle cx="187" cy="160" r="12" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<line x1="296" y1="330.0" x2="334" y2="330.0" stroke="#212b32" stroke-width="3" stroke-linecap="round"/>
+<path d="M332 322.0 L344 330.0 L332 338.0 Z" fill="#212b32"/>
+<g transform="translate(360 60)">
+<clipPath id="clip-t1">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t1)">
+<circle cx="32" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M34 34 L28 40 L34 46" fill="none" stroke="#212b32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="92" font-size="20" font-weight="normal" fill="#212b32" text-anchor="start">GP appointments</text>
+<rect x="20" y="110" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="131.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Book GP appointment</text>
+<text x="22" y="168" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Upcoming appointments</text>
+<rect x="20" y="178" width="220" height="78" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<rect x="34" y="195" width="18" height="16" rx="1.5" fill="none" stroke="#005eb8" stroke-width="2.5"/>
+<rect x="34" y="195" width="18" height="5" fill="#005eb8"/>
+<line x1="39" y1="192" x2="39" y2="197" stroke="#005eb8" stroke-width="2.5"/>
+<line x1="47" y1="192" x2="47" y2="197" stroke="#005eb8" stroke-width="2.5"/>
+<text x="64" y="206" font-size="12" font-weight="bold" fill="#212b32" text-anchor="start">Friday, 9:30</text>
+<text x="64" y="222" font-size="9" font-weight="normal" fill="#212b32" text-anchor="start">General appointment</text>
+<text x="64" y="234" font-size="9" font-weight="normal" fill="#212b32" text-anchor="start">Dr Who</text>
+<text x="64" y="246" font-size="9" font-weight="normal" fill="#212b32" text-anchor="start">Menston Practice</text>
+<circle cx="130" cy="127" r="12" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<line x1="636" y1="330.0" x2="674" y2="330.0" stroke="#212b32" stroke-width="3" stroke-linecap="round"/>
+<path d="M672 322.0 L684 330.0 L672 338.0 Z" fill="#212b32"/>
+<g transform="translate(700 60)">
+<clipPath id="clip-t2">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t2)">
+<circle cx="228" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 35 L233 45 M233 35 L223 45" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="88" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">Check for available GP</text>
+<text x="20" y="110" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">appointments</text>
+<text x="20" y="136" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Use this service to book available</text>
+<text x="20" y="150" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">appointments at your GP surgery.</text>
+<line x1="20" y1="168" x2="240" y2="168" stroke="#aeb7bd" stroke-width="1.5"/>
+<circle cx="27" cy="190" r="6" fill="none" stroke="#005eb8" stroke-width="1.6"/>
+<line x1="27" y1="188" x2="27" y2="193" stroke="#005eb8" stroke-width="1.6"/>
+<circle cx="27" cy="186" r="0.9" fill="#005eb8"/>
+<text x="40" y="194" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">Booking tips from your GP</text>
+<path d="M27 210 L33.5 221 L20.5 221 Z" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="27" y1="214" x2="27" y2="217.5" stroke="#005eb8" stroke-width="1.4"/>
+<text x="40" y="220" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">For urgent medical advice</text>
+<rect x="20" y="482" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="503.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Start now</text>
+<circle cx="40" cy="190" r="12" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<circle cx="34" cy="34" r="14" fill="#005eb8"/>
+<text x="34" y="39" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="56" y="39" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Go to GP appointments</text>
+<circle cx="374" cy="34" r="14" fill="#005eb8"/>
+<text x="374" y="39" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="396" y="39" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Start a full-screen journey</text>
+<circle cx="714" cy="34" r="14" fill="#005eb8"/>
+<text x="714" y="39" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="736" y="39" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Open a sheet</text>
+<g transform="translate(20 670)">
+<clipPath id="clip-t3">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t3)">
+<circle cx="228" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 35 L233 45 M233 35 L223 45" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="88" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">Check for available GP</text>
+<text x="20" y="110" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">appointments</text>
+<text x="20" y="136" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">Use this service to book available</text>
+<text x="20" y="150" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">appointments at your GP surgery.</text>
+<line x1="20" y1="168" x2="240" y2="168" stroke="#aeb7bd" stroke-width="1.5"/>
+<circle cx="27" cy="190" r="6" fill="none" stroke="#005eb8" stroke-width="1.6"/>
+<line x1="27" y1="188" x2="27" y2="193" stroke="#005eb8" stroke-width="1.6"/>
+<circle cx="27" cy="186" r="0.9" fill="#005eb8"/>
+<text x="40" y="194" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">Booking tips from your GP</text>
+<path d="M27 210 L33.5 221 L20.5 221 Z" fill="none" stroke="#005eb8" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="27" y1="214" x2="27" y2="217.5" stroke="#005eb8" stroke-width="1.4"/>
+<text x="40" y="220" font-size="10.5" font-weight="normal" fill="#005eb8" text-anchor="start">For urgent medical advice</text>
+<rect x="20" y="482" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="503.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Start now</text>
+<rect width="260" height="540" fill="#212b32" fill-opacity="0.4"/>
+<path d="M0 266 Q0 250 16 250 L244 250 Q260 250 260 266 L260 540 L0 540 Z" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<rect x="112.0" y="257" width="36" height="5" rx="2.5" fill="#aeb7bd"/>
+<circle cx="228" cy="282" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 277 L233 287 M233 277 L223 287" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="288" font-size="16" font-weight="bold" fill="#212b32" text-anchor="start">Booking tips from</text>
+<text x="20" y="307" font-size="16" font-weight="bold" fill="#212b32" text-anchor="start">your GP</text>
+<rect x="20" y="320" width="210" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="333" width="190" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="346" width="200" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="359" width="120" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="382" width="205" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="395" width="180" height="6" rx="3" fill="#c7cdd1"/>
+<rect x="20" y="408" width="150" height="6" rx="3" fill="#c7cdd1"/>
+<circle cx="228" cy="282" r="17" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<line x1="296" y1="940.0" x2="334" y2="940.0" stroke="#212b32" stroke-width="3" stroke-linecap="round"/>
+<path d="M332 932.0 L344 940.0 L332 948.0 Z" fill="#212b32"/>
+<g transform="translate(360 670)">
+<clipPath id="clip-t4">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t4)">
+<circle cx="32" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M34 34 L28 40 L34 46" fill="none" stroke="#212b32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="228" cy="40" r="13" fill="none" stroke="#212b32" stroke-width="2.5"/>
+<path d="M223 35 L233 45 M233 35 L223 45" stroke="#212b32" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="92" font-size="18" font-weight="normal" fill="#212b32" text-anchor="start">Choose an appointment</text>
+<text x="20" y="116" font-size="10" font-weight="normal" fill="#4c6272" text-anchor="start">Menston Practice</text>
+<rect x="20" y="130" width="220" height="46" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="40" cy="153" r="8" fill="#fff" stroke="#212b32" stroke-width="2"/>
+<circle cx="40" cy="153" r="4.5" fill="#212b32"/>
+<text x="58" y="150" font-size="11" font-weight="bold" fill="#212b32" text-anchor="start">Monday, 14:30</text>
+<text x="58" y="164" font-size="9" font-weight="normal" fill="#4c6272" text-anchor="start">General appointment, Dr Watson</text>
+<rect x="20" y="186" width="220" height="46" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="40" cy="209" r="8" fill="#fff" stroke="#212b32" stroke-width="2"/>
+<text x="58" y="206" font-size="11" font-weight="bold" fill="#212b32" text-anchor="start">Tuesday, 9:00</text>
+<text x="58" y="220" font-size="9" font-weight="normal" fill="#4c6272" text-anchor="start">General appointment, Dr Who</text>
+<rect x="20" y="242" width="220" height="46" rx="4" fill="#fff" stroke="#212b32" stroke-width="2.5"/>
+<circle cx="40" cy="265" r="8" fill="#fff" stroke="#212b32" stroke-width="2"/>
+<text x="58" y="262" font-size="11" font-weight="bold" fill="#212b32" text-anchor="start">Friday, 11:15</text>
+<text x="58" y="276" font-size="9" font-weight="normal" fill="#4c6272" text-anchor="start">General appointment, Dr McCoy</text>
+<rect x="20" y="482" width="220" height="34" rx="3" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130.0" y="503.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Continue</text>
+<circle cx="130" cy="499" r="12" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<line x1="636" y1="940.0" x2="674" y2="940.0" stroke="#212b32" stroke-width="3" stroke-linecap="round"/>
+<path d="M672 932.0 L684 940.0 L672 948.0 Z" fill="#212b32"/>
+<g transform="translate(700 670)">
+<clipPath id="clip-t5">
+<rect width="260" height="540" rx="18"/>
+</clipPath>
+<rect width="260" height="540" rx="18" fill="#f5f5f5"/>
+<g clip-path="url(#clip-t5)">
+<text x="236" y="45" font-size="12" font-weight="bold" fill="#005eb8" text-anchor="end">Done</text>
+<rect x="20" y="70" width="220" height="96" fill="#007f3b" stroke="#212b32" stroke-width="2.5"/>
+<text x="130" y="104" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">Appointment booked</text>
+<text x="130" y="126" font-size="11" font-weight="normal" fill="#fff" text-anchor="middle">Monday, 14:30</text>
+<text x="130" y="141" font-size="10" font-weight="normal" fill="#fff" text-anchor="middle">Dr Watson, Menston Practice</text>
+<text x="20" y="194" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">You can view this appointment in</text>
+<text x="20" y="208" font-size="10" font-weight="normal" fill="#212b32" text-anchor="start">GP appointments.</text>
+<circle cx="222" cy="41" r="17" fill="#ffeb3b" fill-opacity="0.75" stroke="#212b32" stroke-width="2"/>
+</g>
+<rect width="260" height="540" rx="18" fill="none" stroke="#212b32" stroke-width="4"/>
+</g>
+<circle cx="34" cy="644" r="14" fill="#005eb8"/>
+<text x="34" y="649" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="56" y="649" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Dismiss the sheet</text>
+<circle cx="374" cy="644" r="14" fill="#005eb8"/>
+<text x="374" y="649" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="396" y="649" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Move through the steps</text>
+<circle cx="714" cy="644" r="14" fill="#005eb8"/>
+<text x="714" y="649" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="736" y="649" font-size="13" font-weight="bold" fill="#212b32" text-anchor="start">Finish the journey</text>
+</svg>
