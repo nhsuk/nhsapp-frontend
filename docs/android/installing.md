@@ -27,11 +27,10 @@ You’ll need:
 
 In Android Studio:
 
-1. Locate the repository URL by searching for `nhsapp-design-system-android` in GitHub.
-2. Go to ‘File’, then ‘New’, then ‘Project from Version Control’.
-3. Enter the repository URL. If you’re asked to, sign in to GitHub.
-4. Select ‘Clone’, then open the project when it has downloaded.
-5. Open the ‘Terminal’ tool window, and switch to the latest release, for example version 0.1.0:
+1. Go to ‘File’, then ‘New’, then ‘Project from Version Control’.
+2. In the URL box, enter `https://github.com/NHSDigital/nhsapp-design-system-android`.
+3. Select 'Clone', then open the project when it has downloaded. If you’re asked to, sign in to GitHub.
+4. Open the ‘Terminal’ tool window, and switch to the latest release, for example version 0.1.0:
 
 ```bash { .nhsuk-code--button }
 git checkout v0.1.0
