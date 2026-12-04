@@ -34,11 +34,13 @@ Use this guidance alongside:
 
 ## Choosing a navigation pattern
 
-There are 3 main ways to present screens in the native NHS App:
+There are 3 main ways to present screens in the native NHS App.
 
-- [hierarchical navigation](#hierarchical-navigation)
-- [full-screen presentations](#full-screen-presentations)
-- [sheets](#sheets)
+| Pattern | Use it to | iOS | Android |
+| --- | --- | --- | --- |
+| [Hierarchical navigation](#hierarchical-navigation) | move through the structure of the app and into more detail | Push navigation | Navigating to a destination |
+| [Full-screen presentation](#full-screen-presentations) | focus on a distinct task or piece of content | Full-screen cover | Full-screen dialog or a separate navigation flow |
+| [Sheet](#sheets) | show related information or actions over the current screen | Sheet (half or full height) | Modal bottom sheet |
 
 Choose which to use based on what the user is trying to do and how the screen relates to their current journey.
 
@@ -73,7 +75,7 @@ Help users understand where they are by giving each screen a clear title.
 
 Allow users to return to the previous screen using the navigation controls and behaviours of their device.
 
-When users return to a screen, retain their previous position and any relevant filters or selections.
+When users return to a screen, keep their previous position and any relevant filters or selections.
 
 ### iOS
 
@@ -112,7 +114,7 @@ Do not use a full-screen presentation simply because there is a lot of informati
 
 Use hierarchical navigation when users are exploring the main structure of the app or viewing existing healthcare records.
 
-Consider using a sheet for a task that relates directly to the user's current screen.
+Consider using a sheet for a task that relates directly to the user's current screen. Read more about [choosing between a full-height sheet and a full-screen presentation](#full-height-sheets).
 
 ### How to use
 
@@ -122,12 +124,14 @@ Allow users to leave the journey and return to the screen they started from.
 
 A journey can contain multiple screens. Use hierarchical navigation to allow users to move between steps within the journey.
 
+If the journey asks users questions, follow the [questions pattern](/patterns/questions/).
+
 Going back and closing a journey have different purposes:
 
 - going back returns the user to the previous step
 - closing exits the whole journey
 
-Retain information users have entered when they move backwards and forwards between steps, where appropriate.
+Keep information users have entered when they move back and forward between steps.
 
 ### iOS
 
@@ -141,9 +145,11 @@ Where users can go back to a previous step, show the back button alongside the c
 
 ### Android
 
-Use a dedicated full-screen journey within the native navigation structure.
+Use a full-screen dialog for a single screen, such as viewing a document.
 
-Provide an appropriate control in the top app bar to allow users to leave the journey.
+For a journey with more than 1 step, use a separate navigation flow within the native navigation structure.
+
+Provide a control in the top app bar to allow users to leave the journey.
 
 Support the system Back button and gesture to allow users to return to previous steps.
 
@@ -173,7 +179,7 @@ Provide a way for users to finish the journey and return to a relevant screen in
 
 On iOS, use the [done button](/ios/toolbar/#done-button) in the toolbar where appropriate.
 
-On Android, use an appropriate action to finish the journey.
+On Android, use an action that follows Android conventions to finish the journey.
 
 Make sure any information affected by the completed task is updated.
 
@@ -183,7 +189,7 @@ For example, after booking an appointment, users should be able to see their new
 
 A sheet presents information or actions over the user's current screen.
 
-Sheets help users access additional information or complete related tasks without losing their place in the app.
+Sheets help users access more information or complete related tasks without losing their place in the app.
 
 ### When to use
 
@@ -205,21 +211,39 @@ Use hierarchical navigation when users select an item from a list to view its fu
 
 Do not use sheets to hide information that users need to read to complete their task safely.
 
-Avoid presenting sheets on top of other sheets.
+Avoid [presenting a sheet on top of another sheet](#presenting-a-sheet-on-top-of-another-sheet).
 
 ### How to use
 
 Give the sheet a title that describes its purpose.
 
-Choose a height that is appropriate for the content and the user's needs.
+Choose a height that suits the content and the user's needs.
 
-A sheet can occupy part of the screen or extend to near the full height of the screen.
+A sheet can take up part of the screen or extend to near the full height of the screen.
 
 Provide a visible way to dismiss the sheet without requiring users to perform a gesture.
 
 Support native dismissal behaviours where appropriate.
 
-When the sheet is dismissed, return users to their previous screen and retain their context.
+When the sheet is dismissed, return users to their previous screen without losing their place.
+
+### Full-height sheets
+
+A sheet that extends to near the full height of the screen can look similar to a full-screen presentation. The difference is in how users leave them and what happens when they do.
+
+Use a full-screen presentation when:
+
+- the task has more than 1 step
+- users need to focus on the task without distractions
+- leaving by accident would mean users lose information they have entered
+
+Use a sheet, even if it needs to be full height, when:
+
+- the content is self-contained and relates to the screen underneath
+- users are likely to look at it briefly and then return to what they were doing
+- dismissing it by accident would not have a meaningful consequence
+
+If you find you need to stop users from swiping a sheet away so that they do not lose their progress, use a full-screen presentation instead.
 
 ### iOS
 
@@ -241,11 +265,26 @@ Use controls and actions that follow Android conventions.
 
 If users can make changes or selections within a sheet, make it clear how to apply or confirm them.
 
-For example, when filtering messages, users can select the filters they want to use and select 'Apply filters' to return to their list of messages.
+For example, when filtering messages, users can select the filters they want to use and select **Apply filters** to return to their list of messages.
 
-If users dismiss the sheet without applying their changes, retain the previously applied filters.
+If users dismiss the sheet without applying their changes, keep the filters they applied before.
 
 Where dismissing a sheet has a consequence, make this clear to the user.
+
+### Presenting a sheet on top of another sheet
+
+Avoid presenting a sheet on top of another sheet wherever possible. Stacked sheets make it harder for users to understand where they are and how to get back to where they started.
+
+Before stacking sheets, consider whether you can:
+
+- show the content within the existing sheet
+- use a full-screen presentation instead, with hierarchical navigation between steps
+- dismiss the first sheet before presenting the next one
+
+Only stack sheets if there is no other way to meet the user's need. If you do:
+
+- do not stack more than 2 sheets
+- make it clear how to dismiss each sheet and where the user will return to
 
 ## Using navigation patterns together
 
@@ -254,8 +293,8 @@ A journey can use more than one navigation pattern.
 For example, when booking a GP appointment:
 
 1. The user navigates from the home screen to GP appointments using hierarchical navigation.
-2. They select 'Book GP appointment' to start a full-screen journey.
-3. They select 'Booking tips from your GP' to read additional information in a sheet.
+2. They select **Book GP appointment** to start a full-screen journey.
+3. They select **Booking tips from your GP** to read more information in a sheet.
 4. They dismiss the sheet to return to their booking journey.
 5. They navigate through the steps of the journey to book their appointment.
 6. They complete the journey and return to GP appointments.
@@ -274,7 +313,7 @@ Make sure that users on both platforms:
 - can return to their previous screen
 - can leave a task without accidentally submitting information
 - understand the consequences of leaving a task
-- receive appropriate confirmation when a task has been completed
+- get confirmation when they have completed a task
 
 Use the same navigation pattern for similar interactions across NHS App services unless there is a clear user need to do something differently.
 
