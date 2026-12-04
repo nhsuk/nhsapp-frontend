@@ -28,7 +28,7 @@ You can begin by cloning the [NHS App Android prototype](https://github.com/NHSD
 
 To clone it in Android Studio, go to ‘File’, then ‘New’, then ‘Project from Version Control’, and paste the repository’s URL.
 
-Alternatively, you can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template (not ‘Empty Views Activity’). This creates an app that uses Jetpack Compose. Set ‘Minimum SDK’ to API 26 (Android 8.0) or higher, because the design system needs it. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
+Alternatively, you can create a new prototype by starting a new project in Android Studio. Go to ‘File’, then ‘New’, then ‘New Project’, and choose the ‘Empty Activity’ template (not ‘Empty Views Activity’). This creates an app that uses Jetpack Compose. Set ‘Minimum SDK’ to API 26 (Android 8.0) or higher, because the design system needs it, and choose a place to save the project. Then follow the guide to [adding the design system](/android/installing/) for the NHS Android design system.
 
 ## Adding screens
 
