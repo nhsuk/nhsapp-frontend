@@ -21,7 +21,7 @@ You can talk to the NHS App design system team at any step. Ask questions in the
 
 Explore and test the idea with users. Use existing design system components and styles where possible.
 
-If you need a new style or component, create it in your prototype first. If it works well, it can move into the design system later.
+If you need a new style or component, create it in a prototype first. If it works well, it can move into the design system later.
 
 Find out how to prototype for:
 
