@@ -51,7 +51,7 @@ They will also check whether it's needed on iOS, Android and web.
 
 ### 4. Plan and prioritise
 
-The design system team creates a GitHub issue for the build work and link it to the original proposal. You can follow its progress on the [NHS App design system backlog](https://github.com/orgs/nhsuk/projects/8).
+The design system team creates a GitHub issue for the build work and links it to the original proposal. You can follow its progress on the [NHS App design system backlog](https://github.com/orgs/nhsuk/projects/8).
 
 They agree with you who will build it and when. This depends on how urgently your team needs it and how much capacity the design system team has.
 
@@ -69,7 +69,7 @@ Whoever is building it writes the code and the usage guidance for the design sys
 
 The design system team reviews the pull requests, merges them and releases the update for all teams.
 
-They tell teams about the release in Slack and in the version history for [web](/web/version-history/) and [iOS](/ios/version-history/). If your team built a draft version, switch to the released component.
+They tell teams about the release in Slack and in the version history for [web](/web/version-history/) and [iOS](/ios/version-history/). If your team built it, switch to the released version.
 
 ## Get help
 
