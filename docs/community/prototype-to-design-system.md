@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: From prototype to design system
 order: 0
-description: How a new component, variant or pattern goes from a team's prototype to the NHS App design system.
+description: Use this when you've explored a new component, variant or pattern and think other teams could use it.
 help: no
 section: Community
 subsection: Community
@@ -10,8 +10,6 @@ theme: Contributing
 themeOrder: 1
 sectionCaption: Contributing
 ---
-
-Use this when you've explored a new component, variant or pattern and think other teams could use it.
 
 You can talk to the NHS App design system team at any step. Ask questions in the [#nhsapp-design-system](https://nhsdigitalcorporate.enterprise.slack.com/archives/C06GY1LRP19) Slack channel or come to the [native design and research office hours](https://nhsd-confluence.digital.nhs.uk/spaces/NO/pages/1555603192/Native+Design+and+Research+Office+Hours+Calendar).
 
