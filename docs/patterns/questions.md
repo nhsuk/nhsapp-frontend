@@ -32,9 +32,9 @@ For iOS, use the [form layout](/ios/forms/).
 
 Asking just 1 question per page helps users understand what you’re asking them to do, and to focus on the specific question.
 
-### Present the question on top of navigation
+### Present the questions in a focused mode
 
-Questions that form part of a flow should be presented on top of navigation screens, so that the user is focused on the questions.
+Questions that form part of a flow should be presented in a focused mode, so that the user cannot accidentally navigate away. In this app, this means displaying it as a full screen, with the visual appearance of the screen being on top of the screen it is launched from.
 
 Use a back button to let users return to the previous question, and a close button (with optional confirmation) to let them exit the flow.
 
