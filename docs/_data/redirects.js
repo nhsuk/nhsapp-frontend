@@ -44,6 +44,22 @@ export default [
     to: '/web/get-started/nhsapp-prototype/'
   },
   {
+    from: '/web/get-started/nhsapp-prototype/setup/',
+    to: '/web/get-started/nhsapp-prototype/'
+  },
+  {
+    from: '/web/get-started/nhsapp-prototype/how-to-use/',
+    to: '/web/get-started/nhsapp-prototype/'
+  },
+  {
+    from: '/web/get-started/nhsapp-prototype/github/',
+    to: '/web/get-started/nhsapp-prototype/'
+  },
+  {
+    from: '/web/get-started/nhsapp-prototype/heroku/',
+    to: '/web/get-started/nhsapp-prototype/'
+  },
+  {
     from: '/get-started/accessibility-in-the-nhs-app/',
     to: '/accessibility/'
   },
