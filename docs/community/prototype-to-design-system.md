@@ -27,8 +27,7 @@ Find out how to prototype for:
 
 - [web, using the NHS App prototype](/web/get-started/nhsapp-prototype/)
 - [iOS, using Swift and SwiftUI](/ios/prototyping/)
-
-There is no Android prototyping guidance yet. Talk to the design system team if you need help.
+- [Android, using Kotlin and Jetpack Compose](/android/prototyping/)
 
 Share your progress with other teams, for example in Slack, huddles or office hours.
 
