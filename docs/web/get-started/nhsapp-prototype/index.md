@@ -20,38 +20,36 @@ You can also [read a blog about why prototyping in code is important](https://di
 
 ### Install required tools
 
-To use the NHS prototype kit for the NHS app, you'll need a few tools installed. If you already have them, you can skip ahead.
+To use the NHS prototype kit for the NHS app, you'll need a few tools installed.
 
 You need:
 
 - [Node.js](https://nodejs.org/en/download) version 22 or higher
 - an HTML text editor, such as [Visual Studio Code (VS Code)](https://code.visualstudio.com/download)
 
-If you're not sure whether the tools are installed – or how to install them – follow the [NHS prototype kit setup guide](https://prototype-kit.service-manual.nhs.uk/install/) to get everything you need.
+For help installing these, follow the [NHS prototype kit setup guide](https://prototype-kit.service-manual.nhs.uk/install/).
 
 ### Use the template on GitHub
 
 Create your prototype from the NHS app template and store it as a repository in the GitHub NHS Digital organisation.
 
 1. Request access to the GitHub NHS Digital organisation. Follow the [GitHub users guidance on SharePoint](https://nhs.sharepoint.com/:u:/r/sites/X26_EngineeringCOE/SitePages/GitHub-User---how-to-request-access.aspx?csf=1&web=1&e=T1oQKj) (use your `nhs.net` email to access this link).
-2. Once you have access, log in to GitHub using your `nhs.net` email.
-3. Go to the [NHS app template](https://github.com/NHSDigital/nhsuk-prototype-kit-app) and select **Use this template**, then **Create a new repository**.
-4. Choose the [GitHub NHS Digital organisation](https://github.com/NHSDigital) as the owner.
-5. Name your prototype to avoid confusion with production services. Use the format `nhsapp-prototype-[project-name]`, such as `nhsapp-prototype-prescriptions`.
-6. Select **Internal** and **Create repository**.
+2. Go to the [NHS app template](https://github.com/NHSDigital/nhsuk-prototype-kit-app) and select **Use this template**, then **Create a new repository**.
+3. Choose the [GitHub NHS Digital organisation](https://github.com/NHSDigital) as the owner.
+4. Name your prototype to avoid confusion with production services. Use the format `nhsapp-prototype-[project-name]`, such as `nhsapp-prototype-prescriptions`.
+5. Select **Internal** and **Create repository**.
 
 For help using GitHub and GitHub Desktop, see the NHS prototype kit guidance on how to [store code online](https://prototype-kit.service-manual.nhs.uk/guides/github/).
 
 ## Learn how to prototype in code
 
-To use the NHS app prototype, you’ll need some basic knowledge of HTML, like understanding tags and attributes and how to copy and paste code.
+To use the NHS app prototype, you’ll need some basic knowledge of HTML.
 
-If you're new to HTML and CSS, you can get started with online tutorials from:
+Learn HTML with online tutorials from:
 
 - [MDN Web Docs](https://developer.mozilla.org/)
 - [Codecademy](https://www.codecademy.com/)
 - [W3Schools online web tutorials](https://www.w3schools.com/html/default.asp)
-- or other online tutorials
 
 The [NHS prototype kit guides](https://prototype-kit.service-manual.nhs.uk/guides) provide step-by-step instructions – from creating a simple page to building complex user journeys.
 
@@ -82,7 +80,7 @@ You can host your NHS app prototype using Heroku and connect it directly to your
 
 ## Support
 
-For troubleshooting or support, you can ask the design Slack community at:
+For help, ask the design Slack community at:
 
 - [#prototype-kit](https://nhsdigitalcorporate.enterprise.slack.com/archives/C042J3MTJG2)
 - [#help-with-heroku](https://nhsdigitalcorporate.enterprise.slack.com/archives/C089RQPDZ9V)
