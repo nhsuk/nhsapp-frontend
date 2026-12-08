@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="wl-title wl-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
-  <title id="wl-title">How NHS App components are layered on top of platform controls</title>
-  <desc id="wl-desc">Three stacked layers. At the bottom, and widest, is the platform: SwiftUI on iOS and Jetpack Compose with Material 3 on Android, which provide behaviour, accessibility and gestures. In the middle is the NHS App design system, which adds NHS colour, typography and small changes. At the top, and smallest, is your screen, where your team adds content and the user journey. For example, a SwiftUI Toggle or a Material 3 Switch becomes an NHS toggle on a notifications screen.</desc>
+  <title id="wl-title">How NHS app components are layered on top of platform controls</title>
+  <desc id="wl-desc">Three stacked layers. At the bottom, and widest, is the platform: SwiftUI on iOS and Jetpack Compose with Material 3 on Android, which provide behaviour, accessibility and gestures. In the middle is the NHS app design system, which adds NHS colour, typography and small changes. At the top, and smallest, is your screen, where your team adds content and the user journey. For example, a SwiftUI Toggle or a Material 3 Switch becomes an NHS toggle on a notifications screen.</desc>
   <rect width="720" height="330" fill="#f0f4f5"/>
 
   <!-- Layer 3: your screen -->
@@ -10,7 +10,7 @@
 
   <!-- Layer 2: NHS design system -->
   <rect x="110" y="116" width="500" height="76" rx="10" fill="#005eb8"/>
-  <text x="360" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">NHS App design system</text>
+  <text x="360" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">NHS app design system</text>
   <text x="360" y="174" text-anchor="middle" font-size="16" fill="#ffffff">NHS colour, typography and small, deliberate changes</text>
 
   <!-- Layer 1: platform -->

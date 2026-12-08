@@ -45,7 +45,7 @@ Treat these as the starting point for any native design decision. NHS app guidan
 
 Most of the NHS app design system for iOS and Android is not built from scratch. Our components wrap the platform's controls. They add NHS colour and typography and make small, deliberate changes, but keep the control's behaviour.
 
-![Three stacked layers. At the bottom is iOS and Android, made up of SwiftUI, Jetpack Compose and Material 3, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS App design system, which adds NHS colour, typography and small, deliberate changes. At the top is your screen, where your team adds content and the user journey.](/assets/images/native/wrapper-layers.svg)
+![Three stacked layers. At the bottom is iOS and Android, made up of SwiftUI, Jetpack Compose and Material 3, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS app design system, which adds NHS colour, typography and small, deliberate changes. At the top is your screen, where your team adds content and the user journey.](/assets/images/native/wrapper-layers.svg)
 
 For example:
 
