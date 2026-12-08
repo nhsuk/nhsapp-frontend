@@ -75,7 +75,7 @@ You can host your NHS app prototype using Heroku and connect it directly to your
 3. Select **nhs-heroku > nhs-app > New > Create new app**, choose a name `nhsapp-prototype-[project-name]`, select app owner as `nhs-app`, and select region **Europe**.
 4. In the **Deploy** tab of your app, choose **GitHub** as your deployment method, then search and connect to your GitHub repo.
 5. In **Automatic deploys**, choose a branch (usually `main`) and then enable automatic deplotments to publish changes every time you push to GitHub. You can also use the manual deploy option if needed.
-6. In **Settings > Config Vars > Reveal Config Vars** you need to set a password - [see NHS prototype kit guidance for setting a password](https://prototype-kit.service-manual.nhs.uk/guides/publish-your-prototype-online/).
+6. In **Settings > Config Vars > Reveal Config Vars** you need to set a password – [see NHS prototype kit guidance for setting a password](https://prototype-kit.service-manual.nhs.uk/guides/publish-your-prototype-online/).
 7. Select **Open app** to view your prototype.
 
 ## Support
