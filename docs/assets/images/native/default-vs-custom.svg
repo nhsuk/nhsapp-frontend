@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="dvc-title dvc-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
+  <title id="dvc-title">A default control compared with a control built from scratch</title>
+  <desc id="dvc-desc">On the left, the native iOS toggle tinted NHS blue. It comes with screen reader support, text scaling, dark mode, haptics and gestures, and iOS updates. On the right, a toggle drawn from scratch looks similar, but each of those things has to be rebuilt and maintained by the team.</desc>
+  <rect width="720" height="360" fill="#f0f4f5"/>
+
+  <!-- Left panel -->
+  <rect x="20" y="20" width="330" height="320" rx="12" fill="#ffffff" stroke="#d8dde0" stroke-width="2"/>
+  <text x="40" y="56" font-size="20" font-weight="700" fill="#212b32">Default control, restyled</text>
+  <rect x="40" y="76" width="290" height="56" rx="10" fill="#f0f4f5"/>
+  <text x="56" y="110" font-size="17" fill="#212b32">Reminders</text>
+  <rect x="254" y="89" width="60" height="30" rx="15" fill="#005eb8"/>
+  <circle cx="299" cy="104" r="13" fill="#ffffff"/>
+  <g font-size="16" fill="#212b32">
+    <g transform="translate(44 162)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="66" y="168">Read out as a switch</text>
+    <g transform="translate(44 198)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="66" y="204">Scales with text size</text>
+    <g transform="translate(44 234)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="66" y="240">Works in dark mode</text>
+    <g transform="translate(44 270)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="66" y="276">Haptics and gestures</text>
+    <g transform="translate(44 306)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="66" y="312">Improves with each OS update</text>
+  </g>
+
+  <!-- Right panel -->
+  <rect x="370" y="20" width="330" height="320" rx="12" fill="#ffffff" stroke="#d8dde0" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="390" y="56" font-size="20" font-weight="700" fill="#212b32">Built from scratch</text>
+  <rect x="390" y="76" width="290" height="56" rx="10" fill="#f0f4f5"/>
+  <text x="406" y="110" font-size="17" fill="#212b32">Reminders</text>
+  <rect x="604" y="91" width="60" height="26" rx="6" fill="#005eb8"/>
+  <rect x="638" y="94" width="22" height="20" rx="4" fill="#ffffff"/>
+  <g font-size="16" fill="#212b32">
+    <g transform="translate(394 162)"><circle r="11" fill="#d5281b"/><path d="M-4 -4 l8 8 M4 -4 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <text x="416" y="168">Read out as an image</text>
+    <g transform="translate(394 198)"><circle r="11" fill="#d5281b"/><path d="M-4 -4 l8 8 M4 -4 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <text x="416" y="204">Layout breaks at large text</text>
+    <g transform="translate(394 234)"><circle r="11" fill="#d5281b"/><path d="M-4 -4 l8 8 M4 -4 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <text x="416" y="240">Dark mode colours by hand</text>
+    <g transform="translate(394 270)"><circle r="11" fill="#d5281b"/><path d="M-4 -4 l8 8 M4 -4 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <text x="416" y="276">Haptics and gestures rebuilt</text>
+    <g transform="translate(394 306)"><circle r="11" fill="#d5281b"/><path d="M-4 -4 l8 8 M4 -4 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <text x="416" y="312">Falls behind OS updates</text>
+  </g>
+</svg>

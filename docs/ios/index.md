@@ -20,4 +20,6 @@ The iOS design system provides:
 
 To use the design system, [add the Swift package](/ios/installing/) to your app. You can also find guidance on [prototyping for iOS](/ios/prototyping/) and [testing the app using TestFlight](/ios/installing-testflight-app/).
 
+Read about [how we use default controls in native apps](/patterns/use-default-controls/).
+
 Use the [NHS App patterns](/patterns/) alongside the iOS guidance, and read about [accessibility in the iOS app](/accessibility/ios/).
