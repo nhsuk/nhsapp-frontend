@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
-title: Use default controls in native apps
-description: How we build native NHS App screens on the controls that come with iOS and Android, and why.
+title: Use default controls and platform conventions
+description: 
 order: 1
 section: Patterns
 subsection: Patterns
@@ -10,13 +10,13 @@ themeOrder: 4
 sectionCaption: Native apps
 ---
 
-When we design native NHS App screens for iPhone and Android, we start with the platform's own controls. We change them only as much as we need to for them to feel like the NHS.
+When we design native NHS app screens for iPhone and Android, we start with the platform's own controls. We change them only as much as we need to for them to feel like the NHS.
 
 This applies to the [iOS](/ios/) and [Android](/android/) apps. It does not apply to the web-based parts of the NHS App.
 
 ## Why we use default controls
 
-People use the NHS App alongside lots of other apps on their phone. They already know how a switch, a back button or a list works on their device. If our controls behave the same way, people do not have to learn anything new.
+People use the NHS app alongside lots of other apps on their phone. They already know how a toggle (iOS) / switch (Android), a back button, or a list works on their device. If our controls behave the same way, people do not have to learn anything new.
 
 Default controls also come with a lot of things built in, including:
 
@@ -28,9 +28,9 @@ Default controls also come with a lot of things built in, including:
 
 If you build a control from scratch, your team has to rebuild and test all of these. It's easy to miss one, and it's hard to keep them working as the platform changes.
 
-![A native iOS toggle, tinted NHS blue, next to a similar-looking toggle built from scratch. The native toggle is read out as a switch, scales with text size, works in dark mode, has haptics and gestures, and improves with each OS update. The custom toggle is read out as an image, its layout breaks at large text sizes, dark mode colours are set by hand, haptics and gestures must be rebuilt, and it falls behind OS updates.](/assets/images/native/default-vs-custom.svg)
+![A native iOS toggle, tinted NHS blue, next to a similar-looking toggle built from scratch. The native toggle is read out as a toggle or switch, scales with text size, works in dark mode, has haptics and gestures, and improves with each OS update. The custom toggle is read out as an image, its layout breaks at large text sizes, dark mode colours are set by hand, haptics and gestures must be rebuilt, and it falls behind OS updates.](/assets/images/native/default-vs-custom.svg)
 
-Default controls also improve when Apple and Google update them. When iOS 26 introduced a new look for toolbars and tab bars, screens built with standard SwiftUI took it on without extra work. A custom control would have looked out of place until someone rebuilt it.
+Default controls also improve when Apple and Google update them. For instance, when iOS 26 introduced a new look for toolbars and tab bars, screens built with standard SwiftUI took it on without extra work. A custom control would have looked out of place until someone rebuilt it.
 
 ## Follow the platform guidelines
 
@@ -39,34 +39,37 @@ Apple and Google publish detailed guidance on how their controls should look and
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) for iOS and iPadOS
 - [Material 3](https://m3.material.io/) and [Android Developers design guidance](https://developer.android.com/design/ui/mobile) for Android
 
-Treat these as the starting point for any native design decision. NHS App guidance builds on them, so if this site does not cover something, follow the platform guidance.
+Treat these as the starting point for any native design decision. NHS app guidance builds on them, so if this site does not cover something, try to follow the platform guidance.
 
 ## How the design system follows this approach
 
-Most of the NHS App design system for iOS and Android is not built from scratch. Our components wrap the platform's controls. They add NHS colour and typography and make small, deliberate changes, but keep the control's behaviour.
+Most of the NHS app design system for iOS and Android is not built from scratch. Our components wrap the platform's controls. They add NHS colour and typography and make small, deliberate changes, but keep the control's behaviour.
 
 ![Three stacked layers. At the bottom is iOS and Android, made up of SwiftUI, Jetpack Compose and Material 3, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS App design system, which adds NHS colour, typography and small, deliberate changes. At the top is your screen, where your team adds content and the user journey.](/assets/images/native/wrapper-layers.svg)
 
 For example:
 
-| NHS App component | iOS                                              | Android                                                       |
-| ----------------- | ------------------------------------------------ | ------------------------------------------------------------- |
-| Buttons           | SwiftUI `Button` with an NHS `ButtonStyle`       | Material 3 `Button`, `OutlinedButton` and `TextButton`        |
-| Toggles           | SwiftUI `Toggle` with `.toggleStyle(.nhsToggle)` | Material 3 `Switch`                                           |
-| Choosing 1 option | SwiftUI `Picker` with `.pickerStyle(.inline)`    | Material 3 `RadioButton`                                      |
-| Forms and lists   | SwiftUI `Form` and `List` with NHS styles        | Material 3 `Checkbox`, with NHS list rows                     |
-| Top bar           | SwiftUI toolbar, with NHS toolbar items          | Material 3 `TopAppBar` and `LargeTopAppBar`                   |
-| Typography        | NHS type styles that scale with Dynamic Type     | The [Material 3 type scale](/android/typography/) in Frutiger |
+| Component       | iOS design system                                                                                          | Android design system                                                                                                                            |
+| --------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Buttons         | [`.nhsPrimary`, `.nhsSecondary` and other button styles](/ios/buttons/), on a SwiftUI `Button`             | [`NHSPrimaryButton`, `NHSSecondaryButton` and `NHSTertiaryButton`](/android/buttons/), on Material 3 `Button`, `OutlinedButton` and `TextButton` |
+| Toggles         | [`.toggleStyle(.nhsToggle)`](/ios/toggle/), on a SwiftUI `Toggle`                                          | `NHSSwitch` and `NHSSwitchRow`, on a Material 3 `Switch`                                                                                         |
+| Radio lists     | [`.pickerStyle(.inline)`](/ios/picker/) on a SwiftUI `Picker`, inside `.formStyle(.nhsForm)`               | `NHSRadioGroup`, on a Material 3 `RadioButton`                                                                                                   |
+| Checkboxes      | [`.toggleStyle(.nhsToggle)`](/ios/forms/), because iOS uses toggles to choose more than one option         | `NHSCheckboxRow` to choose options from a list, or `NHSSwitchRow` to turn a setting on or off, on a Material 3 `Checkbox` or `Switch`            |
+| Forms and lists | [`.formStyle(.nhsForm)`](/ios/forms/), [`.nhsListStyle()` and `.nhsListRowStyle()`](/ios/lists/)           | `NHSListSection` and `NHSListItem`                                                                                                               |
+| Top bar         | [NHS toolbar items](/ios/toolbar/), such as `CloseToolbarItem` and `DoneToolbarItem`, in a SwiftUI toolbar | `NHSSmallTopAppBar`, `NHSMediumTopAppBar` and `NHSLargeTopAppBar`, on Material 3 top app bars                                                    |
+| Typography      | [NHS fonts](/ios/typography/), such as `.nhsBody` and `.nhsTitle`, that scale with Dynamic Type            | The [Material 3 type scale](/android/typography/) in Frutiger, applied by `NHSAppTheme`                                                          |
+
+Checkboxes show why the names do not always match. iOS has no checkbox control, so we use toggles when people can choose more than one option. On Android, we use checkboxes to choose options from a list, and switches to turn a setting on or off.
 
 The [iOS toggle](/ios/toggle/) is a good example. The NHS style rebuilds the system toggle from its configuration and only changes the tint and the label font. VoiceOver, haptics and the disabled state all still come from iOS.
 
 ## The same component looks different on each platform
 
-An NHS toggle looks like an iOS switch on iPhone and a Material switch on Android. This is intentional.
+An NHS toggle looks like an iOS toggle on iPhone and a Material switch on Android. This is intentional.
 
-We aim for the NHS App to feel like the NHS on both platforms, not to look identical on both. We keep the brand the same: colour, typography, icons where we can, and the words we use. We let each platform keep its own controls, navigation and gestures.
+We aim for the NHS app to feel like the NHS on both platforms, not to look identical on both. We keep the brand the same: colour, typography, icons where we can, and the words we use. We let each platform keep its own controls, navigation and gestures.
 
-![The same notifications screen on iOS and Android, using the same NHS blue, typography and words. On iOS there is a back button with a chevron, a large title, rows grouped in a rounded card and iOS toggles. On Android there is a back arrow in a top app bar, rows without a card and Material 3 switches with a tick on the thumb when on.](/assets/images/native/same-component-two-platforms.svg)
+![The same notifications screen on iOS and Android, using the same NHS blue, typography and words. On iOS there is a round, translucent Liquid Glass back button with a chevron and no text, a large title, rows grouped in a rounded card, iOS toggles and a fully rounded Save button. On Android there is a back arrow on its own in the top app bar, a large title below it, rows without a card and Material 3 switches with a tick on the thumb when on.](/assets/images/native/same-component-two-platforms.svg)
 
 Do not copy an iOS design onto Android, or the other way round. For example, do not:
 
@@ -95,7 +98,7 @@ Try not to change:
 
 Work through these steps in order.
 
-![Four steps in order: 1, use an NHS App design system component. 2, use the platform's default control. 3, adapt a default control with its own styles. 4, shown as a last resort, build a custom control. Most needs are met by steps 1 to 3. If you reach step 4, test with assistive technology and propose it to the design system team.](/assets/images/native/decision-order.svg)
+![Four steps in order: 1, use an NHS app design system component. 2, use the platform's default control. 3, adapt a default control with its own styles. 4, shown as a last resort, build a custom control. Most needs are met by steps 1 to 3. If you reach step 4, test with assistive technology and propose it to the design system team.](/assets/images/native/decision-order.svg)
 
 1. Use a component from the design system for [iOS](/ios/components/) or [Android](/android/components/).
 2. Use the platform's default control, following the Apple or Material guidance.

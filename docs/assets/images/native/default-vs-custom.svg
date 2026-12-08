@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="dvc-title dvc-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
   <title id="dvc-title">A default control compared with a control built from scratch</title>
-  <desc id="dvc-desc">On the left, the native iOS toggle tinted NHS blue. It comes with screen reader support, text scaling, dark mode, haptics and gestures, and iOS updates. On the right, a toggle drawn from scratch looks similar, but each of those things has to be rebuilt and maintained by the team.</desc>
+  <desc id="dvc-desc">On the left, the native iOS toggle tinted NHS blue. It is read out as a toggle or switch, and comes with screen reader support, text scaling, dark mode, haptics and gestures, and iOS updates. On the right, a toggle drawn from scratch looks similar, but each of those things has to be rebuilt and maintained by the team.</desc>
   <rect width="720" height="360" fill="#f0f4f5"/>
 
   <!-- Left panel -->
@@ -12,7 +12,7 @@
   <circle cx="299" cy="104" r="13" fill="#ffffff"/>
   <g font-size="16" fill="#212b32">
     <g transform="translate(44 162)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="66" y="168">Read out as a switch</text>
+    <text x="66" y="168">Read out as a toggle/switch</text>
     <g transform="translate(44 198)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
     <text x="66" y="204">Scales with text size</text>
     <g transform="translate(44 234)"><circle r="11" fill="#007f3b"/><path d="M-5 0 l3.5 4 l7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>

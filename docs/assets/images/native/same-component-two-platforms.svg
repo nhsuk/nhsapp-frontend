@@ -1,14 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="sc-title sc-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
   <title id="sc-title">The same NHS App screen on iOS and Android</title>
-  <desc id="sc-desc">Two phones showing the same notifications screen. Both use NHS blue, NHS typography and the same words. On iOS, there is a back button with a chevron at the top left, a large title, rows grouped in a rounded card and iOS-style toggles. On Android, there is a back arrow in a top app bar, rows without a card and Material 3 switches, with a tick on the thumb when on. Each platform keeps its own controls and behaviour.</desc>
+  <desc id="sc-desc">Two phones showing the same notifications screen. Both use NHS blue, NHS typography and the same words. On iOS, there is a round, translucent Liquid Glass back button with a chevron and no text at the top left, a large title, rows grouped in a rounded card, iOS-style toggles and a fully rounded Save button. On Android, there is a back arrow on its own in the top app bar, a large title below it, rows without a card and Material 3 switches, with a tick on the thumb when on. Each platform keeps its own controls and behaviour.</desc>
+  <defs>
+    <linearGradient id="sc-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
   <rect width="720" height="500" fill="#f0f4f5"/>
 
   <!-- iOS phone -->
   <rect x="50" y="20" width="280" height="420" rx="36" fill="#212b32"/>
   <rect x="60" y="30" width="260" height="400" rx="28" fill="#f0f4f5"/>
   <rect x="155" y="38" width="70" height="20" rx="10" fill="#212b32"/>
-  <path d="M82 84 l-8 8 l8 8" fill="none" stroke="#005eb8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="92" y="98" font-size="16" fill="#005eb8">Back</text>
+  <!-- Liquid Glass back button -->
+  <circle cx="94" cy="92" r="20" fill="#212b32" fill-opacity="0.06"/>
+  <circle cx="94" cy="91" r="19" fill="url(#sc-glass)" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M80 84 a19 19 0 0 1 28 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M97 83 l-8 8 l8 8" fill="none" stroke="#212b32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="76" y="140" font-size="26" font-weight="700" fill="#212b32">Notifications</text>
   <rect x="72" y="160" width="236" height="104" rx="12" fill="#ffffff"/>
   <text x="88" y="198" font-size="16" fill="#212b32">Appointments</text>
@@ -18,7 +27,7 @@
   <text x="88" y="244" font-size="16" fill="#212b32">Prescriptions</text>
   <rect x="244" y="225" width="50" height="26" rx="13" fill="#d8dde0"/>
   <circle cx="257" cy="238" r="11" fill="#ffffff"/>
-  <rect x="72" y="360" width="236" height="48" rx="12" fill="#007f3b"/>
+  <rect x="72" y="360" width="236" height="48" rx="24" fill="#007f3b"/>
   <text x="190" y="390" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Save</text>
   <rect x="140" y="418" width="100" height="5" rx="2.5" fill="#212b32"/>
   <text x="190" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#212b32">iOS</text>
@@ -28,7 +37,7 @@
   <rect x="400" y="30" width="260" height="400" rx="22" fill="#ffffff"/>
   <circle cx="530" cy="46" r="7" fill="#212b32"/>
   <path d="M434 92 h-18 M424 84 l-8 8 l8 8" fill="none" stroke="#212b32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="448" y="99" font-size="21" fill="#212b32">Notifications</text>
+  <text x="416" y="140" font-size="26" font-weight="700" fill="#212b32">Notifications</text>
   <text x="416" y="198" font-size="16" fill="#212b32">Appointments</text>
   <rect x="582" y="176" width="58" height="32" rx="16" fill="#005eb8"/>
   <circle cx="624" cy="192" r="12" fill="#ffffff"/>

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="do-title do-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
   <title id="do-title">The order to work through before building a custom control</title>
-  <desc id="do-desc">Four steps in order. 1: use an NHS App design system component. 2: use the platform's default control. 3: adapt a default control using the platform's own styling options. 4, shown with a dashed outline as a last resort: build a custom control, then test it and propose it to the design system team.</desc>
+  <desc id="do-desc">Four steps in order. 1: use an NHS app design system component. 2: use the platform's default control. 3: adapt a default control using the platform's own styling options. 4, shown with a dashed outline as a last resort: build a custom control, then test it and propose it to the design system team.</desc>
   <rect width="720" height="300" fill="#f0f4f5"/>
   <g font-size="16" fill="#212b32">
     <rect x="20" y="30" width="155" height="180" rx="10" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
     <circle cx="52" cy="66" r="18" fill="#005eb8"/><text x="52" y="72" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
-    <text x="36" y="118" font-weight="700">Use an NHS</text><text x="36" y="140" font-weight="700">App design</text><text x="36" y="162" font-weight="700">system</text><text x="36" y="184" font-weight="700">component</text>
+    <text x="36" y="118" font-weight="700">Use an NHS</text><text x="36" y="140" font-weight="700">app design</text><text x="36" y="162" font-weight="700">system</text><text x="36" y="184" font-weight="700">component</text>
 
     <path d="M180 120 h16" stroke="#4c6272" stroke-width="3"/><path d="M194 112 l8 8 l-8 8" fill="none" stroke="#4c6272" stroke-width="3" stroke-linejoin="round"/>
 
