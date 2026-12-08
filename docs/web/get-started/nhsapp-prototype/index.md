@@ -1,6 +1,6 @@
 ---
 layout: layouts/docs.njk
-title: NHS Prototype kit
+title: NHS prototype kit
 order: 1
 help: no
 section: Web
