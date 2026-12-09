@@ -8,7 +8,7 @@ theme: Components
 
 The banner is a highly visible, tappable card that draws attention to an important action, such as proving your identity or giving feedback.
 
-![Screenshot of a pale green banner with the text 'Tell us what you think about the NHS App', a bold green link 'Give feedback' and a green speech bubble icon](/assets/images/android/banner-solid.png)
+![Screenshot of a pale green banner with the text 'Tell us what you think about the NHS app', a bold green link 'Give feedback' and a green speech bubble icon](/assets/images/android/banner-solid.png)
 
 ## When to use
 
@@ -46,7 +46,7 @@ The text sets the height of the banner. The icon stays a fixed size and is verti
 
 ## How to use
 
-Use `BannerCard` from the NHS App design system.
+Use `BannerCard` from the NHS app design system.
 
 The banner calls `onClick` when tapped. Use it to navigate to another screen, open a link, show a sheet or trigger any other action.
 
@@ -54,11 +54,11 @@ The banner calls `onClick` when tapped. Use it to navigate to another screen, op
 
 Use the solid style for less important prompts, such as inviting users to give feedback. The default colours are pale green with a dark green action label.
 
-![Screenshot of a pale green banner with the text 'Tell us what you think about the NHS App', a bold green link 'Give feedback' and a green speech bubble icon](/assets/images/android/banner-solid.png)
+![Screenshot of a pale green banner with the text 'Tell us what you think about the NHS app', a bold green link 'Give feedback' and a green speech bubble icon](/assets/images/android/banner-solid.png)
 
 ```kotlin { .nhsuk-code--button }
 BannerCard(
-    title = "Tell us what you think about the NHS App",
+    title = "Tell us what you think about the NHS app",
     actionText = "Give feedback",
     onClick = { /* open the feedback form */ }
 )
@@ -70,13 +70,13 @@ Use the outlined style to give a prompt more emphasis. For example, proving your
 
 If you are not sure which style to use, start with solid. Save outlined for the most important prompt on a screen.
 
-![Screenshot of a white banner with a purple border, the text 'Prove your identity to access all NHS App features', a bold purple link 'Prove who you are' and a pale purple shield icon with a person on it](/assets/images/android/banner-outlined.png)
+![Screenshot of a white banner with a purple border, the text 'Prove your identity to access all NHS app features', a bold purple link 'Prove who you are' and a pale purple shield icon with a person on it](/assets/images/android/banner-outlined.png)
 
 Set a white background, a border colour, and matching action text and icon colours:
 
 ```kotlin { .nhsuk-code--button }
 BannerCard(
-    title = "Prove your identity to access all NHS App features",
+    title = "Prove your identity to access all NHS app features",
     actionText = "Prove who you are",
     onClick = { /* start proving your identity */ },
     backgroundColor = MaterialTheme.nhsWhite,
@@ -87,7 +87,7 @@ BannerCard(
 )
 ```
 
-Use colours from the NHS App theme, such as `MaterialTheme.nhsPurple`, so the banner adapts to dark mode and high contrast.
+Use colours from the NHS app theme, such as `MaterialTheme.nhsPurple`, so the banner adapts to dark mode and high contrast.
 
 ## Writing for banners
 
