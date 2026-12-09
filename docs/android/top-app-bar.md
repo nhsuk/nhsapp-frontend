@@ -59,7 +59,7 @@ A long title wraps onto 2 lines. When it collapses, it shows on 1 line and is cu
 
 Use `collapsedTitle` to give a shorter version for the collapsed bar, so it is not cut off.
 
-![Screenshot of a back arrow with the large bold heading 'Choose a pharmacy for your prescriptions' wrapping onto 2 lines](/assets/images/android/top-app-bar-long-title.png)
+![Screenshot of a phone screen with a back arrow and the large bold heading 'Choose a pharmacy for your prescriptions' wrapping onto 2 lines below it](/assets/images/android/top-app-bar-long-title.png)
 
 ```kotlin { .nhsuk-code--button }
 NHSLargeTopAppBarScaffold(
@@ -77,7 +77,7 @@ An icon may help users recognise a section. Only use it on the first screen the 
 
 The icon stays next to the title when the bar collapses.
 
-![Screenshot of 2 phone screens: on the left, a blue pill icon in a pale blue circle next to the large bold heading 'Prescriptions'; on the right, the same screen scrolled so the icon and heading are smaller](/assets/images/android/top-app-bar-icon.png)
+![Screenshot of 2 phone screens: on the left, a back arrow with a blue pill icon in a pale blue circle and the large bold heading 'Prescriptions' below it; on the right, the same screen scrolled so the icon and heading are smaller and next to the back arrow](/assets/images/android/top-app-bar-icon.png)
 
 `NHSLargeTopAppBarScaffold` does not support icons, so use `NHSLargeTopAppBar` with a Material 3 `Scaffold`. Pass the scroll behaviour to both, so the bar collapses as the content scrolls.
 
@@ -90,7 +90,8 @@ Scaffold(
         NHSLargeTopAppBar(
             title = "Prescriptions",
             titleIcon = MaterialSymbols.PILL,
-            navigationType = NHSTopAppBarNavigationType.None,
+            navigationType = NHSTopAppBarNavigationType.Back,
+            onBackClick = { /* go back */ },
             scrollBehavior = scrollBehavior
         )
     },
