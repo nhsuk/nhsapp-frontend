@@ -6,13 +6,13 @@ subsection: Components
 theme: Components
 ---
 
-An information card gives users context or tells them about something they should know. It shows an icon, a bold title and an optional subtitle in a coloured card, and it has no action.
+An information card gives users context or tells them about something they should not miss. It is purely informational and has no associated action.
 
 ![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'This service is currently unavailable' and the text 'Try again later.'](/assets/images/android/warning-card.png)
 
 ## When to use
 
-Use an information card to give users context about what they are looking at, or to tell them about something they should know.
+Use an information card to give users context about what they are looking at, or to tell them about something it is critical they not miss.
 
 For example:
 
@@ -42,11 +42,11 @@ There are 3 severities. Each one has its own colours, icon and spoken label, so 
 
 ## How to use
 
-Use `InformationCard`, `WarningCard` or `CriticalWarningCard` from the NHS App design system. Icons are set using codepoints from `MaterialSymbols`.
+Use `InformationCard`, `WarningCard` or `CriticalWarningCard` from the NHS app design system. Icons are set using codepoints from `MaterialSymbols`.
 
 ### Information
 
-Use `InformationCard` for neutral, helpful context. You must choose an icon that matches the message.
+Use `InformationCard` for call out important contextual information. You must choose an icon that matches the message.
 
 ![Screenshot of a pale blue card with a blue location pin icon, the bold title 'Showing pharmacies near you' and the text 'Based on your registered address'](/assets/images/android/information-card.png)
 
