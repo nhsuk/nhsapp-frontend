@@ -122,4 +122,4 @@ Both colour pairings meet [WCAG AA](https://www.w3.org/WAI/WCAG21/Understanding/
 
 ## Research
 
-This component is not yet being used by the live NHS App, but several rounds of research have been done on it.
+If your team has tested the profile card with users, please [share your research findings](/community/share-findings/).
