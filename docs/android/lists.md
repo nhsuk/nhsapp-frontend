@@ -97,7 +97,7 @@ Write section titles in sentence case and keep them short.
 
 ### Rows with icons
 
-Use `customIcon` to show an icon in a pale blue circle at the start of the row. Use filled Material Symbols, as in the NHS App's home screen.
+Use `customIcon` to show an icon in a pale blue circle at the start of the row. Use filled Material Symbols, as in the NHS app's home screen.
 
 Use `supportingText` to explain where the row leads. Use `badge` to show a count, such as the number of unread messages.
 
@@ -194,7 +194,7 @@ Use `NHSListItem` directly in the same way when you need its other options, such
 
 Rows are white by default. You can change the style of a whole section.
 
-For a group of links to further information, use the secondary background with blue text. This is how the "Information and support" section looks on the NHS App's home screen.
+For a group of links to further information, use the secondary background with blue text. This is how the "Information and support" section looks on the NHS app's home screen.
 
 ![Screenshot of a section titled 'Information and support' with 3 grey rows with blue text: 'Check your symptoms using 111 online', 'Find health information and advice' and 'Find NHS services near you'](/assets/images/android/list-links.png)
 
