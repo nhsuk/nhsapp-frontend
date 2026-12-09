@@ -14,8 +14,8 @@ The campaign card is a tappable card that helps users learn about a public healt
 
 Use a campaign card to promote prioritised public health campaigns that:
 
-- are relevant to most NHS App users
-- meet the [standards for NHS App integration](https://digital.nhs.uk/services/nhs-app/how-to-integrate-with-the-nhs-app/standards-for-nhs-app-integration) if they take users to an external campaign website
+- are relevant to most NHS app users
+- meet the [standards for NHS app integration](https://digital.nhs.uk/services/nhs-app/how-to-integrate-with-the-nhs-app/standards-for-nhs-app-integration) if they take users to an external campaign website
 
 Use one campaign card per screen at most.
 
@@ -44,7 +44,7 @@ The layout adapts to the space the card has, not the size of the screen:
 
 ## How to use
 
-Use `CampaignCard` from the NHS App design system.
+Use `CampaignCard` from the NHS app design system.
 
 The card calls `onClick` when tapped. Use it to navigate to another screen, open a link, show a sheet or trigger any other action.
 
@@ -59,7 +59,7 @@ CampaignCard(
 )
 ```
 
-The panel is dark blue by default. If you change it with `backgroundColor`, use a colour from the NHS App theme that has enough contrast with white text.
+The panel is dark blue by default. If you change it with `backgroundColor`, use a colour from the NHS app theme that has enough contrast with white text.
 
 ## Writing for this component
 
