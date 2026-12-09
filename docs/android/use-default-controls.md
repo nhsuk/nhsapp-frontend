@@ -25,7 +25,18 @@ Default controls also come with a lot of things built in, including:
 
 If you build a control from scratch, your team has to rebuild and test all of these. It's easy to miss one, and it's hard to keep them working as Android and Material 3 change.
 
-![On the left, a Material 3 switch in NHS blue. It is read out by TalkBack as a switch, scales with font size, works in dark theme, has a large enough touch target with visual feedback, and improves with Material 3 updates. On the right, a similar-looking switch built from scratch is read out as an image, its layout breaks at large font sizes, its dark theme colours are set by hand, its touch target and feedback have to be rebuilt, and it falls behind Material 3 updates.](/assets/images/native/default-vs-custom-android.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/default-vs-custom-android.png" alt="Two Reminders rows with blue switches that look almost the same. One is labelled Default control, the other Built from scratch.">
+  <figcaption class="nhsuk-image__caption">They look alike, but only the default switch comes with the built-in behaviour.</figcaption>
+</figure>
+
+| What it does              | Default control                 | Built from scratch                       |
+| ------------------------- | ------------------------------- | ---------------------------------------- |
+| TalkBack                  | Read out as a switch            | Not read out as a switch                 |
+| Font size                 | Scales with the user's settings | Switch stays the same size               |
+| Dark theme                | Adapts on its own               | Colours set by hand                      |
+| Touch target and feedback | Built in                        | Have to be rebuilt                       |
+| Material 3 updates        | Takes on the new look           | Stays the same until someone rebuilds it |
 
 Default controls keep up with Android and Material 3, so nobody has to decide whether a custom control should match the old look or the new one. Parts that come from Android itself, such as the back gesture, system dialogs and permission prompts, always match the version of Android the person is using. Material 3 components come with the app, so they update when we update the Material 3 library. For example, when Google introduced Material 3 Expressive, with new shapes, sizes and motion, screens built with standard Material 3 components could take it on without being redesigned. A custom control would have looked out of place until someone rebuilt it.
 
@@ -37,7 +48,10 @@ Default controls keep up with Android and Material 3, so nobody has to decide wh
 
 Most of the NHS app design system for Android is not built from scratch. Our components use Material 3's own controls. They add NHS colour and typography and make small, deliberate changes, but keep the control's behaviour.
 
-![Three stacked layers. At the bottom is Android, with Jetpack Compose and Material 3, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS app design system, which adds NHS colour, typography and small, deliberate changes. At the top is your screen, where your team adds content and the user journey.](/assets/images/native/wrapper-layers-android.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/wrapper-layers-android.svg" alt="Three stacked layers: Android with Jetpack Compose and Material 3 at the bottom, the NHS app design system in the middle and your screen at the top.">
+  <figcaption class="nhsuk-image__caption">Our components sit between Material 3 and your screen.</figcaption>
+</figure>
 
 In Jetpack Compose, you change how controls look mainly through the Material theme, which sets colours, typography and shapes for the whole app. The controls keep working the same way.
 
@@ -65,7 +79,10 @@ An NHS switch looks like a Material switch on Android and an iOS toggle on iPhon
 
 We aim for the NHS app to feel like the NHS on both platforms, not to look identical on both. We keep the brand the same: colour, typography, icons where we can, and the words we use. We let each platform keep its own controls, navigation and gestures.
 
-![The same NHS notifications screen on iPhone, on the left, and Android, on the right, with the same NHS blue, typography and words. Both have a large 'Notifications' title, 4 settings in a white card (Appointment reminders and Prescription updates on, Messages from your GP surgery and Health campaigns off), the text 'You can change these at any time' and a green Save button. On iPhone there is a round back button with a chevron, rows separated by lines and iOS toggles. On Android there is a back arrow in the top app bar, rows separated by small gaps and Material 3 switches, with a tick on the thumb when on and a dash when off.](/assets/images/native/same-component-two-platforms.png)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/same-component-two-platforms.png" alt="The same Notifications settings screen on iPhone and on Android.">
+  <figcaption class="nhsuk-image__caption">Same NHS colour, type and words, with each platform's own controls.</figcaption>
+</figure>
 
 Do not copy an iOS design onto Android, or the other way round. For example, on Android do not:
 
@@ -94,7 +111,10 @@ Try not to change:
 
 Work through these steps in order.
 
-![Four steps in order: 1, use an NHS app design system component. 2, use the platform's default control. 3, adapt a default control using the platform's own options. 4, shown as a last resort, build a custom control. Most needs are met by steps 1 to 3. If you reach step 4, test with assistive technology and propose it to the design system team.](/assets/images/native/decision-order.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/decision-order.svg" alt="Four numbered steps. The fourth, build a custom control, is in a dashed box.">
+  <figcaption class="nhsuk-image__caption">Most needs are met by the first 3 steps.</figcaption>
+</figure>
 
 1. Use a component from the [Android design system](/android/components/).
 2. Use a standard Material 3 component, following Google's guidance.

@@ -25,7 +25,19 @@ Default controls also come with a lot of things built in, including:
 
 If you build a control from scratch, your team has to rebuild and test all of these. It's easy to miss one, and it's hard to keep them working as iOS changes.
 
-![On the left, a native iOS toggle tinted NHS blue. It is read out by VoiceOver as a switch, scales with text size, works in dark mode, shows On/Off Labels when that setting is on, has haptics and gestures, and improves with each iOS update. On the right, a similar-looking toggle built from scratch is read out as an image, its layout breaks at large text sizes, its dark mode colours are set by hand, it ignores the On/Off Labels setting, its haptics and gestures have to be rebuilt, and it falls behind iOS updates.](/assets/images/native/default-vs-custom-ios.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/default-vs-custom-ios.png" alt="Two Reminders rows with blue toggles that look almost the same. One is labelled Default control, the other Built from scratch.">
+  <figcaption class="nhsuk-image__caption">They look alike, but only the default toggle comes with the built-in behaviour.</figcaption>
+</figure>
+
+| What it does         | Default control                   | Built from scratch                       |
+| -------------------- | --------------------------------- | ---------------------------------------- |
+| VoiceOver            | Read out as a switch              | Not read out as a switch                 |
+| Text size            | Scales with Dynamic Type          | Switch stays the same size               |
+| Dark mode            | Adapts on its own                 | Colours set by hand                      |
+| On/Off Labels        | Shows them when the setting is on | Ignores the setting                      |
+| Haptics and gestures | Built in                          | Have to be rebuilt                       |
+| iOS updates          | Takes on the new look             | Stays the same until someone rebuilds it |
 
 Default controls always match the version of iOS the person is using. Nobody has to decide whether a custom control should match the old look or the new one. For example, when iOS 26 introduced Liquid Glass, with a new look for toolbars, tab bars and buttons, screens built with standard SwiftUI took it on without extra work. People still on an older version of iOS kept the look they were used to. A custom control would have looked out of place on one version or the other until someone rebuilt it.
 
@@ -37,7 +49,10 @@ Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-in
 
 Most of the NHS app design system for iOS is not built from scratch. Our components use SwiftUI's own controls. They add NHS colour and typography and make small, deliberate changes, but keep the control's behaviour.
 
-![Three stacked layers. At the bottom is iOS and SwiftUI, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS app design system, which adds NHS colour, typography and small, deliberate changes. At the top is your screen, where your team adds content and the user journey.](/assets/images/native/wrapper-layers-ios.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/wrapper-layers-ios.svg" alt="Three stacked layers: iOS and SwiftUI at the bottom, the NHS app design system in the middle and your screen at the top.">
+  <figcaption class="nhsuk-image__caption">Our components sit between SwiftUI and your screen.</figcaption>
+</figure>
 
 In SwiftUI, you change how a control looks by giving it a style, such as a button style or a toggle style. The control keeps working the same way.
 
@@ -68,7 +83,10 @@ An NHS toggle looks like an iOS toggle on iPhone and a Material switch on Androi
 
 We aim for the NHS app to feel like the NHS on both platforms, not to look identical on both. We keep the brand the same: colour, typography, icons where we can, and the words we use. We let each platform keep its own controls, navigation and gestures.
 
-![The same NHS notifications screen on iPhone, on the left, and Android, on the right, with the same NHS blue, typography and words. Both have a large 'Notifications' title, 4 settings in a white card (Appointment reminders and Prescription updates on, Messages from your GP surgery and Health campaigns off), the text 'You can change these at any time' and a green Save button. On iPhone there is a round back button with a chevron, rows separated by lines and iOS toggles. On Android there is a back arrow in the top app bar, rows separated by small gaps and Material 3 switches, with a tick on the thumb when on and a dash when off.](/assets/images/native/same-component-two-platforms.png)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/same-component-two-platforms.png" alt="The same Notifications settings screen on iPhone and on Android.">
+  <figcaption class="nhsuk-image__caption">Same NHS colour, type and words, with each platform's own controls.</figcaption>
+</figure>
 
 Do not copy an iOS design onto Android, or the other way round. For example, on iOS do not:
 
@@ -97,7 +115,10 @@ Try not to change:
 
 Work through these steps in order.
 
-![Four steps in order: 1, use an NHS app design system component. 2, use the platform's default control. 3, adapt a default control using the platform's own options. 4, shown as a last resort, build a custom control. Most needs are met by steps 1 to 3. If you reach step 4, test with assistive technology and propose it to the design system team.](/assets/images/native/decision-order.svg)
+<figure class="nhsuk-image">
+  <img class="nhsuk-image__img" src="/assets/images/native/decision-order.svg" alt="Four numbered steps. The fourth, build a custom control, is in a dashed box.">
+  <figcaption class="nhsuk-image__caption">Most needs are met by the first 3 steps.</figcaption>
+</figure>
 
 1. Use a component from the [iOS design system](/ios/components/).
 2. Use a standard SwiftUI control, following Apple's guidance.
