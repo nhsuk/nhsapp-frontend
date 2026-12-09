@@ -12,7 +12,7 @@ sectionCaption: Native apps
 
 When we design native NHS app screens for iPhone and Android, we start with the platform's own controls. We change them only as much as we need to for them to feel like the NHS.
 
-This applies to the [iOS](/ios/) and [Android](/android/) apps. It does not apply to the web-based parts of the NHS App.
+This applies to the [iOS](/ios/) and [Android](/android/) apps. It does not apply to the web-based parts of the NHS app.
 
 ## Why we use default controls
 
