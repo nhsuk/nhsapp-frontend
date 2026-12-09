@@ -73,9 +73,9 @@ Most components are built in the first 2 ways:
 - [toolbar items](/ios/toolbar/), such as close and done, go in the standard SwiftUI toolbar
 - [typography](/ios/typography/) uses NHS fonts that still scale with Dynamic Type
 
-iOS has no checkbox. When people can choose more than one option, use toggles in a [form](/ios/forms/).
+For example, the NHS toggle style only tints the toggle NHS blue and changes the label font. VoiceOver, haptics, the On/Off Labels setting and the disabled state all still come from iOS.
 
-The [toggle](/ios/toggle/) is a good example. The NHS style tints the native toggle NHS blue and changes the label font. VoiceOver, haptics, the On/Off Labels setting and the disabled state all still come from iOS.
+iOS has no checkbox, so when people can choose more than one option, use toggles in a [form](/ios/forms/).
 
 ## The same component looks different on each platform
 

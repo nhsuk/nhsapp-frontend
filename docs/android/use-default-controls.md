@@ -71,7 +71,9 @@ Most components are built in the first 2 ways:
 - [typography](/android/typography/) uses the Material 3 type scale in the NHS font, set by the theme
 - [colour](/android/colour/) uses NHS colours, set by the theme
 
-Use checkboxes when people can choose more than one option from a list. Use a switch to turn a single setting on or off.
+For example, the NHS switch only sets NHS colours on the Material 3 switch and adds a tick to the thumb. TalkBack, the touch target, the animation and the disabled state all still come from Material 3.
+
+Use checkbox rows when people can choose more than one option from a list, and a switch to turn a single setting on or off.
 
 ## The same component looks different on each platform
 
