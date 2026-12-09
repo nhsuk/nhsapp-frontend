@@ -117,7 +117,7 @@ Work through these steps in order.
 
 <figure class="nhsuk-image">
   <img class="nhsuk-image__img" src="/assets/images/native/decision-order.svg" alt="Four numbered steps. The fourth, build a custom control, is in a dashed box.">
-  <figcaption class="nhsuk-image__caption">Most needs are met by the first 3 steps.</figcaption>
+  <figcaption class="nhsuk-image__caption">Most needs are met by steps 1 to 3. If you reach step 4, test it with assistive technology and propose it to the design system team.</figcaption>
 </figure>
 
 1. Use a component from the [iOS design system](/ios/components/).
