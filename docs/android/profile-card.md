@@ -36,7 +36,7 @@ What happens when the user taps the card depends on the version:
 
 ## How to use
 
-Use `NHSProfileCard` from the NHS App design system. Set `isProxy` to choose the version.
+Use `NHSProfileCard` from the NHS app design system. Set `isProxy` to choose the version.
 
 ### Your own profile
 
@@ -56,7 +56,7 @@ NHSProfileCard(
 
 Format the NHS number in 3 groups of digits, as this is easier to read out and check.
 
-Users can touch and hold the card to copy their NHS number. A menu appears with a "Copy NHS number" option. When they choose it, the number is copied to the clipboard and a message confirms it.
+Users can press and hold the card to copy their NHS number. A menu appears with a "Copy NHS number" option. When they choose it, the number is copied to the clipboard and a message confirms it.
 
 ![Screenshot of the pale blue profile card for Kevin Francis with a menu below the NHS number containing a copy icon and the option 'Copy NHS number'](/assets/images/android/profile-card-copy.png)
 
