@@ -67,40 +67,9 @@ NHSListSection(
 )
 ```
 
-### More than one answer to a question
+### Questions with more than one answer
 
-When users can select more than one answer to a question, give each option its own switch. Use the question as the screen title.
-
-![A screen asking 'Which symptoms do you have?', with Cough and Runny nose switched on, Sore throat and Headache switched off, and a green Continue button at the bottom](/assets/images/android/switch-multiple-selection.png)
-
-```kotlin { .nhsuk-code--button }
-var hasCough by remember { mutableStateOf(false) }
-var hasSoreThroat by remember { mutableStateOf(false) }
-var hasRunnyNose by remember { mutableStateOf(false) }
-var hasHeadache by remember { mutableStateOf(false) }
-
-Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-    Text(
-        text = "Which symptoms do you have?",
-        style = MaterialTheme.typography.headlineSmall
-    )
-
-    NHSListSection(
-        content = listOf(
-            { NHSSwitchRow(label = "Cough", checked = hasCough, onCheckedChange = { hasCough = it }) },
-            { NHSSwitchRow(label = "Sore throat", checked = hasSoreThroat, onCheckedChange = { hasSoreThroat = it }) },
-            { NHSSwitchRow(label = "Runny nose", checked = hasRunnyNose, onCheckedChange = { hasRunnyNose = it }) },
-            { NHSSwitchRow(label = "Headache", checked = hasHeadache, onCheckedChange = { hasHeadache = it }) }
-        )
-    )
-
-    NHSPrimaryButton(
-        text = "Continue",
-        onClick = { /* navigate to the next screen */ },
-        modifier = Modifier.fillMaxWidth()
-    )
-}
-```
+Do not use switches to answer a question, such as "Which symptoms do you have?". A switch changes a setting as soon as the user taps it. When users choose more than one answer and then confirm with a button such as "Continue", use [checkboxes](/android/checkboxes/) instead.
 
 ### Switch with a subtitle
 
