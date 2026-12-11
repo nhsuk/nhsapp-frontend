@@ -1,6 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Banner
+discussionID: 711
 section: iOS
 subsection: Components
 theme: Components
