@@ -1,15 +1,14 @@
-{% set isComponent = subsection == "Components" %}
-{% set isStyle = subsection == "Styles" %}
-{% set isHelpPattern = theme == "Help users to" %}
-{% set feedbackSubject = "this pattern" %}
-
-{% if isComponent %}
+{% if subsection == "Components" %}
   {% set feedbackSubject = "this component" %}
-{% elif isStyle %}
+{% elif subsection == "Styles" %}
   {% set feedbackSubject = "these styles" %}
+{% elif subsection == "Patterns" %}
+  {% set feedbackSubject = "this pattern" %}
+{% else %}
+  {% set feedbackSubject = "this page" %}
 {% endif %}
 
-{% if (discussionID or backlogID) and (isComponent or isStyle or isHelpPattern) %}
+{% if discussionID or backlogID %}
   <h2>Help improve {{ feedbackSubject }}</h2>
 
   <p>The NHS App design system team would like to hear:</p>
