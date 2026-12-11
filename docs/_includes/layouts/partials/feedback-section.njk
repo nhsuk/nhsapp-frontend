@@ -1,14 +1,14 @@
-{% if subsection == "Components" %}
-  {% set feedbackSubject = "this component" %}
-{% elif subsection == "Styles" %}
-  {% set feedbackSubject = "these styles" %}
-{% elif subsection == "Patterns" %}
-  {% set feedbackSubject = "this pattern" %}
-{% else %}
-  {% set feedbackSubject = "this page" %}
-{% endif %}
-
 {% if discussionID or issueID %}
+  {% if subsection == "Components" %}
+    {% set feedbackSubject = "this component" %}
+  {% elif subsection == "Styles" %}
+    {% set feedbackSubject = "these styles" %}
+  {% elif subsection == "Patterns" %}
+    {% set feedbackSubject = "this pattern" %}
+  {% else %}
+    {% set feedbackSubject = "this page" %}
+  {% endif %}
+
   <h2>Help improve {{ feedbackSubject }}</h2>
 
   <p>The NHS App design system team would like to hear:</p>
