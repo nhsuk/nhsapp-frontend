@@ -9,10 +9,10 @@ colourGroups:
         light: "#f0f4f5"
         dark: "#1b2429"
       - token: nhsText
-        light: "#212b33"
+        light: "#212b32"
         dark: "#ffffff"
       - token: nhsSecondaryText
-        light: "#4c6273"
+        light: "#4c6272"
         dark: "#c8d3d9"
       - token: nhsBorder
         light: "#ccdff0"
@@ -29,13 +29,13 @@ colourGroups:
   - heading: Core palette
     colours:
       - token: nhsBlue
-        light: "#0060bf"
-        dark: "#2ca2ff"
+        light: "#005eb8"
+        dark: "#52a0ff"
       - token: nhsAquaGreen
-        light: "#4aa199"
+        light: "#00a499"
         dark: "#58bbb2"
       - token: nhsBlack
-        light: "#212b33"
+        light: "#212b32"
         dark: "#ffffff"
       - token: nhsGreen
         light: "#007f3b"
@@ -63,13 +63,13 @@ colourGroups:
   - heading: Greyscale
     colours:
       - token: nhsGrey1
-        light: "#4c6273"
+        light: "#4c6272"
         dark: "#c8d3d9"
       - token: nhsGrey2
-        light: "#778792"
+        light: "#768692"
         dark: "#aab5bc"
       - token: nhsGrey3
-        light: "#aeb7be"
+        light: "#aeb7bd"
         dark: "#7b888f"
       - token: nhsGrey4
         light: "#d8dde0"
@@ -80,64 +80,70 @@ colourGroups:
   - heading: Dark variants
     colours:
       - token: nhsDarkAquaGreen
-        light: "#25514d"
-        dark: "#94faea"
+        light: "#004a45"
+        dark: "#bae6e3"
       - token: nhsDarkBlue
-        light: "#00386e"
-        dark: "#add1ff"
+        light: "#003087"
+        dark: "#ccdff1"
       - token: nhsDarkGreen
         light: "#004c23"
-        dark: "#adffc7"
+        dark: "#cce5d8"
       - token: nhsDarkOrange
-        light: "#603700"
-        dark: "#ffd2ad"
+        light: "#5f3800"
+        dark: "#fbe8cc"
       - token: nhsDarkPink
-        light: "#681645"
-        dark: "#ffcce2"
+        light: "#6e234b"
+        dark: "#efd3e3"
       - token: nhsDarkPurple
-        light: "#402463"
-        dark: "#daccff"
+        light: "#330072"
+        dark: "#ded6e8"
       - token: nhsDarkRed
         light: "#801810"
-        dark: "#ffb5ad"
+        dark: "#f7d4d1"
+      - token: nhsDarkWarmYellow
+        light: "#664a0b"
+        dark: "#fff1d2"
       - token: nhsDarkYellow
-        light: "#4c4612"
-        dark: "#ffe799"
+        light: "#595215"
+        dark: "#fff9c4"
   - heading: Pale variants
     colours:
       - token: nhsPaleAquaGreen
-        light: "#c9e3e0"
-        dark: "#1e403d"
+        light: "#bae6e3"
+        dark: "#004a45"
       - token: nhsPaleBlue
         light: "#ccdff1"
-        dark: "#002f5c"
+        dark: "#003087"
       - token: nhsPaleGreen
         light: "#cce5d8"
         dark: "#004c23"
       - token: nhsPaleOrange
-        light: "#fce7cc"
-        dark: "#513000"
+        light: "#fbe8cc"
+        dark: "#5f3800"
       - token: nhsPalePink
         light: "#efd3e3"
-        dark: "#541238"
+        dark: "#6e234b"
       - token: nhsPalePurple
         light: "#ded6e8"
-        dark: "#3f2361"
+        dark: "#330072"
       - token: nhsPaleRed
         light: "#f7d4d1"
-        dark: "#4a1917"
+        dark: "#801810"
+      - token: nhsPaleWarmYellow
+        light: "#fff1d2"
+        dark: "#664a0b"
       - token: nhsPaleYellow
-        light: "#fff7b1"
-        dark: "#423d10"
+        light: "#fff9c4"
+        dark: "#595215"
   - heading: Fixed colours
     description: These use the same colour value in both light and dark mode. Use them when you need a colour that does not change.
     colours:
       - token: nhsBlueOnly
         light: "#005eb8"
       - token: nhsAquaGreenOnly
-        light: "#4aa199"
+        light: "#00a499"
       - token: nhsBlackOnly
-        light: "#232b32"
+        light: "#212b32"
       - token: nhsGreenOnly
         light: "#007f3b"
       - token: nhsOrangeOnly
@@ -151,29 +157,29 @@ colourGroups:
       - token: nhsWhiteOnly
         light: "#ffffff"
       - token: nhsDarkAquaGreenOnly
-        light: "#25514d"
+        light: "#004a45"
       - token: nhsDarkBlueOnly
-        light: "#00386e"
+        light: "#003087"
       - token: nhsDarkGreenOnly
         light: "#004c23"
       - token: nhsDarkOrangeOnly
-        light: "#5a390f"
+        light: "#5f3800"
       - token: nhsDarkPinkOnly
-        light: "#681645"
+        light: "#6e234b"
       - token: nhsDarkPurpleOnly
-        light: "#402463"
+        light: "#330072"
       - token: nhsDarkRedOnly
         light: "#801810"
       - token: nhsDarkYellowOnly
-        light: "#4c4612"
+        light: "#595215"
       - token: nhsPaleAquaGreenOnly
-        light: "#c9e3e0"
+        light: "#bae6e3"
       - token: nhsPaleBlueOnly
         light: "#ccdff1"
       - token: nhsPaleGreenOnly
         light: "#cce5d8"
       - token: nhsPaleOrangeOnly
-        light: "#f8e8cf"
+        light: "#fbe8cc"
       - token: nhsPalePinkOnly
         light: "#efd3e3"
       - token: nhsPalePurpleOnly
@@ -181,7 +187,7 @@ colourGroups:
       - token: nhsPaleRedOnly
         light: "#f7d4d1"
       - token: nhsPaleYellowOnly
-        light: "#fff7b1"
+        light: "#fff9c4"
 section: iOS
 subsection: Styles
 theme: Styles
