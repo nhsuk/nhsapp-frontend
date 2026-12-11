@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Default browser integration
 description: This type of integration opens a service in the user's default browser. 
-backlogID: 450
+issueID: 450
 order: 1
 childPage: true
 section: Patterns

@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Badge
 description: Use badges to alert users to unread information. Badges can include a number count.
-backlogID: 21
+issueID: 21
 section: Web
 subsection: Components
 theme: Components
