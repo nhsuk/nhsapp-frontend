@@ -8,7 +8,7 @@
   {% set feedbackSubject = "this page" %}
 {% endif %}
 
-{% if discussionID or backlogID %}
+{% if discussionID or issueID %}
   <h2>Help improve {{ feedbackSubject }}</h2>
 
   <p>The NHS App design system team would like to hear:</p>
@@ -21,7 +21,7 @@
   {% if discussionID %}
     {% set feedbackUrl = "https://github.com/nhsuk/nhsapp-frontend/discussions/" + discussionID %}
   {% else %}
-    {% set feedbackUrl = "https://github.com/nhsuk/nhsapp-frontend/issues/" + backlogID %}
+    {% set feedbackUrl = "https://github.com/nhsuk/nhsapp-frontend/issues/" + issueID %}
   {% endif %}
 
   <p>Add these comments to the <a href="{{ feedbackUrl }}">'{{ title }}' discussion on GitHub</a>.</p>

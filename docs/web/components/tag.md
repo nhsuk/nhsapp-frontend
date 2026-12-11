@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Tag
 description: Use tags to show a status. Tags only display information and are not interactive.
-backlogID: 11
+issueID: 11
 section: Web
 subsection: Components
 theme: Components

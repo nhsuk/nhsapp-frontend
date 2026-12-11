@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Get help while using the NHS App 
 description: Use the app help button to let users access help information while they use the NHS App.  
-backlogID: 447
+issueID: 447
 section: Patterns
 subsection: Patterns
 theme: Help users to
