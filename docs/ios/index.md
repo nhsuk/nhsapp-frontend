@@ -8,7 +8,7 @@ subsectionIndex: true
 subsectionOrder: 1
 ---
 
-Use this guidance to design and build native NHS App screens for iPhone and iPad using SwiftUI.
+Use this guidance to design and build native NHS app screens for iPhone and iPad using SwiftUI.
 
 The iOS design system provides:
 
@@ -20,4 +20,6 @@ The iOS design system provides:
 
 To use the design system, [add the Swift package](/ios/installing/) to your app. You can also find guidance on [prototyping for iOS](/ios/prototyping/) and [testing the app using TestFlight](/ios/installing-testflight-app/).
 
-Use the [NHS App patterns](/patterns/) alongside the iOS guidance, and read about [accessibility in the iOS app](/accessibility/ios/).
+Read about [how we use default controls in the iOS app](/ios/use-default-controls/).
+
+Use the [NHS app patterns](/patterns/) alongside the iOS guidance, and read about [accessibility in the iOS app](/accessibility/ios/).

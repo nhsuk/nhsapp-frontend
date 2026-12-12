@@ -75,6 +75,10 @@ export default [
     from: '/get-started/',
     to: '/web/'
   },
+  {
+    from: '/patterns/use-default-controls/',
+    to: '/ios/use-default-controls/'
+  },
   ...movedWebRoutes.map((route) => ({
     from: `/${route}`,
     to: `/web/${route}`
