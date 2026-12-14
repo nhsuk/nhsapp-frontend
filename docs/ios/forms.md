@@ -64,25 +64,7 @@ When submitting a form that requires a request to a server, consider what should
 
 If the user doesn’t need to know that the request was immediately successful, for example, sending some feedback on a service, the request should be asynchronously sent in the background to avoid delaying the user.
 
-To stop users changing the form while it is being submitted, disable the form and put only the submit button into the loading state. The other buttons and inputs turn grey, and the submit button keeps its colours:
-
-![Screenshot of 2 'Notifications' forms side by side. On the left, the toggles, the green 'Save preferences' button and the 'Cancel' button are active. On the right, the toggles and 'Cancel' button are greyed out, and the green button shows a spinner and 'Saving'](/assets/images/ios/button-loading-form.png)
-
-```swift { .nhsuk-code--button }
-Form {
-    Toggle("Appointments", isOn: $appointments)
-    Toggle("Prescriptions", isOn: $prescriptions)
-}
-.formStyle(.nhsForm)
-.formActions {
-    Button("Save preferences") { save() }
-        .buttonStyle(.nhsPrimary)
-        .nhsButtonLoading(isSaving, title: "Saving")
-    Button("Cancel") { cancel() }
-        .buttonStyle(.nhsSecondary)
-}
-.disabled(isSaving)
-```
+To stop users changing the form while it is being submitted, add `.disabled()` to the form and put only the submit button into the loading state. The other buttons and inputs turn grey, and the submit button keeps its colours.
 
 Apply `.nhsButtonLoading()` to the submit button only. If you apply it to `.formActions` or another container, every NHS-styled button inside it will show the loading state.
 
