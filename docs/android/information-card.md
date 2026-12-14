@@ -6,7 +6,9 @@ subsection: Components
 theme: Components
 ---
 
-An information card gives users context or tells them about something they should not miss. It is purely informational and has no associated action.
+Use information cards to highlight important details. 
+
+Information cards are only for giving information and cannot be selected. Use the variation that reflects how critical the details are. 
 
 ![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'This service is currently unavailable' and the text 'Try again later.'](/assets/images/android/warning-card.png)
 
