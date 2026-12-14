@@ -46,7 +46,7 @@ Use `InformationCard`, `WarningCard` or `CriticalWarningCard` from the NHS app d
 
 ### Information
 
-Use `InformationCard` for call out important contextual information. You must choose an icon that matches the message.
+Use `InformationCard` to help users identify and understand important content. Choose an icon that matches the message.
 
 ![Screenshot of a pale blue card with a blue location pin icon, the bold title 'Showing pharmacies near you' and the text 'Based on your registered address'](/assets/images/android/information-card.png)
 
