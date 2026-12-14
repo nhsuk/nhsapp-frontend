@@ -10,7 +10,7 @@ Use information cards to highlight important details.
 
 Information cards are only for giving information and cannot be selected. Use the variation that reflects how critical the details are.
 
-![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS App.'](/assets/images/android/warning-card.png)
+![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS app.'](/assets/images/android/warning-card.png)
 
 ## When to use
 
@@ -76,12 +76,12 @@ InformationCard(
 
 Use `WarningCard` for important information users should not skip, such as a warning before turning on a setting.
 
-![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS App.'](/assets/images/android/warning-card.png)
+![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS app.'](/assets/images/android/warning-card.png)
 
 ```kotlin { .nhsuk-code--button }
 WarningCard(
     title = "If you share this device",
-    subtitle = "Anyone else with a saved face or fingerprint can log in to your NHS App."
+    subtitle = "Anyone else with a saved face or fingerprint can log in to your NHS app."
 )
 ```
 
@@ -110,7 +110,7 @@ Do not start with "please" or use alarming language. The colour and the spoken l
 
 This component supports font scaling, dark mode, high contrast and TalkBack.
 
-TalkBack reads an information card as one item, starting with its severity, then the title and subtitle. For example, "Important. If you share this device. Anyone else with a saved face or fingerprint can log in to your NHS App." The icon is decorative and is not read out.
+TalkBack reads an information card as one item, starting with its severity, then the title and subtitle. For example, "Important. If you share this device. Anyone else with a saved face or fingerprint can log in to your NHS app." The icon is decorative and is not read out.
 
 If you change the colours, check that the text has enough contrast against the background to meet at least [WCAG AA](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html).
 
