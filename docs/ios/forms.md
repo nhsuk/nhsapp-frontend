@@ -60,7 +60,9 @@ var body: some View {
 
 ### Submitting a form
 
-If submitting the form takes time, such as saving to a server, show the submit button in a [loading state](/ios/buttons#loading-button).
+When submitting a form that requires a request to a server, consider what should happen next. If the user needs to know that the request was successful, or if the response determines which screen to show next, show the submit button in a [loading state](/ios/buttons#loading-button).
+
+If the user doesn’t need to know that the request was immediately successful, for example, sending some feedback on a service, the request should be asynchronously sent in the background to avoid delaying the user.
 
 To stop users changing the form while it is being submitted, disable the form and put only the submit button into the loading state. The other buttons and inputs turn grey, and the submit button keeps its colours:
 
