@@ -6,11 +6,11 @@ subsection: Components
 theme: Components
 ---
 
-Use information cards to highlight important details. 
+Use information cards to highlight important details.
 
-Information cards are only for giving information and cannot be selected. Use the variation that reflects how critical the details are. 
+Information cards are only for giving information and cannot be selected. Use the variation that reflects how critical the details are.
 
-![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'This service is currently unavailable' and the text 'Try again later.'](/assets/images/android/warning-card.png)
+![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS App.'](/assets/images/android/warning-card.png)
 
 ## When to use
 
@@ -19,15 +19,16 @@ Use an information card when there is extra context or an important detail users
 For example:
 
 - explaining how results on a screen have been filtered
-- telling users that a service is not available
-- telling users that something important has changed, such as a cancelled appointment
+- highlighting important information users should not skip before continuing, such as a warning before turning on a setting
+- telling users that part of a screen is not available
+- telling users that something important has changed, such as a cancelled appointment on an appointment details screen
 
 ## When not to use
 
 Do not use an information card:
 
 - to ask users to take an action
-- for errors in a form
+- for errors
 - for long content – keep it to a title and a short sentence
 
 ## How it works
@@ -36,10 +37,10 @@ An information card has an icon, a bold title and an optional subtitle. It is no
 
 There are 3 severities. Each one has its own colours, icon and spoken label, so the severity is not shown by colour alone.
 
-| Component             | Colours                             | Default icon | TalkBack reads     |
-| --------------------- | ----------------------------------- | ------------ | ------------------ |
-| `InformationCard`     | Pale blue with a blue icon          | You choose   | "Information"      |
-| `WarningCard`         | Pale yellow with a dark yellow icon | Warning      | "Important"          |
+| Component             | Colours                             | Default icon | TalkBack reads   |
+| --------------------- | ----------------------------------- | ------------ | ---------------- |
+| `InformationCard`     | Pale blue with a blue icon          | You choose   | "Information"    |
+| `WarningCard`         | Pale yellow with a dark yellow icon | Warning      | "Important"      |
 | `CriticalWarningCard` | Pale red with dark red text         | Report       | "Very important" |
 
 ## How to use
@@ -73,14 +74,14 @@ InformationCard(
 
 ### Warning
 
-Use `WarningCard` for something users should be aware of that is not critical, such as a service being unavailable.
+Use `WarningCard` for important information users should not skip, such as a warning before turning on a setting.
 
-![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'This service is currently unavailable' and the text 'Try again later.'](/assets/images/android/warning-card.png)
+![Screenshot of a pale yellow card with a dark yellow warning triangle icon, the bold title 'If you share this device' and the text 'Anyone else with a saved face or fingerprint can log in to your NHS App.'](/assets/images/android/warning-card.png)
 
 ```kotlin { .nhsuk-code--button }
 WarningCard(
-    title = "This service is currently unavailable",
-    subtitle = "Try again later."
+    title = "If you share this device",
+    subtitle = "Anyone else with a saved face or fingerprint can log in to your NHS App."
 )
 ```
 
@@ -109,7 +110,7 @@ Do not start with "please" or use alarming language. The colour and the spoken l
 
 This component supports font scaling, dark mode, high contrast and TalkBack.
 
-TalkBack reads an information card as one item, starting with its severity, then the title and subtitle. For example, "Warning. This service is currently unavailable. Try again later." The icon is decorative and is not read out.
+TalkBack reads an information card as one item, starting with its severity, then the title and subtitle. For example, "Important. If you share this device. Anyone else with a saved face or fingerprint can log in to your NHS App." The icon is decorative and is not read out.
 
 If you change the colours, check that the text has enough contrast against the background to meet at least [WCAG AA](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html).
 
