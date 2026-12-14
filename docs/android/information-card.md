@@ -97,7 +97,7 @@ CriticalWarningCard(
 
 ## Writing for information cards
 
-Make the title say the most important thing. Users may not read the subtitle.
+Include the most important details in the title. Users may not read the subtitle.
 
 Use the subtitle to explain why, or what the user can do next. Keep it to one short sentence.
 
