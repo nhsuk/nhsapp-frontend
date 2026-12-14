@@ -28,6 +28,8 @@ Buttons for a [form](/ios/forms), such as a ‘Continue’ button, should be pla
 
 Buttons scale with Dynamic Type and adapt to Dark Mode. Text wraps onto multiple lines if needed and is never truncated.
 
+If an action takes time to complete, such as saving or sending something, you can show the button in a [loading state](#loading-button).
+
 ## How to use
 
 Use a standard [SwiftUI Button](https://developer.apple.com/documentation/swiftui/button) and apply NHS styles using the `.buttonStyle()` modifier.
@@ -135,6 +137,36 @@ HStack(spacing: 12) {
 }
 ```
 
+### Loading button
+
+Use a loading button if an action takes time, such as loading more messages. It shows a spinner and ‘Loading’ in place of the label, and stops users tapping the button again.
+
+Do not use it for actions that happen straight away.
+
+![Screenshot of a white button with a blue border labelled 'Load more messages', and the same button showing a spinner and 'Loading'](/assets/images/ios/button-loading-secondary.png)
+
+```swift { .nhsuk-code--button }
+Button("Load more messages") {
+    loadMore()
+}
+.buttonStyle(.nhsSecondary)
+.nhsButtonLoading(isLoadingMore)
+```
+
+You can use `title` to change ‘Loading’ to say what is happening, such as ‘Sending’.
+
+![Screenshot of a green button labelled 'Confirm and send', and the same button showing a spinner and 'Sending'](/assets/images/ios/button-loading-primary.png)
+
+```swift { .nhsuk-code--button }
+Button("Confirm and send") {
+    send()
+}
+.buttonStyle(.nhsPrimary)
+.nhsButtonLoading(isSending, title: "Sending")
+```
+
+To use a loading button in a form, see [submitting a form](/ios/forms#submitting-a-form).
+
 ### Container-level style
 
 ![Screenshot of a green 'Primary' button above 3 white buttons with blue borders labelled 'Secondary 1', 'Secondary 2' and 'Secondary 3'](/assets/images/ios/button-container-level.png)
@@ -157,6 +189,10 @@ This component supports Dynamic Type, Dark Mode and VoiceOver.
 
 Disabled buttons fade visually but remain in the accessibility tree, so VoiceOver users know the action exists even when it is not available.
 
+When a loading button starts loading, VoiceOver announces the loading text, such as ‘Loading’. The button keeps its original label, so VoiceOver reads it as, for example, ‘Load more messages, dimmed, button’.
+
 ## Research
 
 These button styles are not yet being used by the live NHS App, but several rounds of research have been done on them.
+
+We need to test the loading button with VoiceOver users. In particular, we want to find out whether the loading text should always be announced, or only when loading takes longer than a couple of seconds, to avoid unnecessary announcements when the action is quick. We know VoiceOver should not repeat the button's original label when loading starts.

@@ -58,4 +58,14 @@ var body: some View {
 }
 ```
 
+### Submitting a form
+
+When submitting a form that requires a request to a server, consider what should happen next. If the user needs to know that the request was successful, or if the response determines which screen to show next, show the submit button in a [loading state](/ios/buttons#loading-button).
+
+If the user doesn’t need to know that the request was immediately successful, for example, sending some feedback on a service, the request should be asynchronously sent in the background to avoid delaying the user.
+
+To stop users changing the form while it is being submitted, add `.disabled()` to the form and put only the submit button into the loading state. The other buttons and inputs turn grey, and the submit button keeps its colours.
+
+Apply `.nhsButtonLoading()` to the submit button only. If you apply it to `.formActions` or another container, every NHS-styled button inside it will show the loading state.
+
 For full documentation, see [SwiftUI: Form](https://developer.apple.com/documentation/SwiftUI/Form) on the Apple developer documentation website.
