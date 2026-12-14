@@ -37,8 +37,8 @@ There are 3 severities. Each one has its own colours, icon and spoken label, so 
 | Component             | Colours                             | Default icon | TalkBack reads     |
 | --------------------- | ----------------------------------- | ------------ | ------------------ |
 | `InformationCard`     | Pale blue with a blue icon          | You choose   | "Information"      |
-| `WarningCard`         | Pale yellow with a dark yellow icon | Warning      | "Warning"          |
-| `CriticalWarningCard` | Pale red with dark red text         | Report       | "Critical warning" |
+| `WarningCard`         | Pale yellow with a dark yellow icon | Warning      | "Important"          |
+| `CriticalWarningCard` | Pale red with dark red text         | Report       | "Very important" |
 
 ## How to use
 
