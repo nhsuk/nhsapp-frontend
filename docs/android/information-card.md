@@ -12,7 +12,7 @@ An information card gives users context or tells them about something they shoul
 
 ## When to use
 
-Use an information card to give users context about what they are looking at, or to tell them about something it is critical they not miss.
+Use an information card when there is extra context or an important detail users need to know about.
 
 For example:
 
