@@ -101,7 +101,7 @@ CriticalWarningCard(
 
 Include the most important details in the title. Users may not read the subtitle.
 
-Use the subtitle to explain why, or what the user can do next. Keep it to one short sentence.
+Use the subtitle to explain what the user can do next. Keep it to one short sentence.
 
 Do not start with "please" or use alarming language. The colour and the spoken label already show how serious the message is.
 
