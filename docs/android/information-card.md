@@ -27,7 +27,7 @@ For example:
 Do not use an information card:
 
 - to ask users to take an action
-- for errors in a form – show these next to the field the user needs to fix
+- for errors in a form
 - for long content – keep it to a title and a short sentence
 
 ## How it works
