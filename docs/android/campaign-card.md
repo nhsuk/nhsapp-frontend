@@ -78,7 +78,7 @@ This component supports font scaling, dark mode, high contrast and TalkBack.
 
 TalkBack reads the card as a single item, combining the title and description.
 
-The photograph is treated as decorative, so it is not read out. Check the [service manual guidance on alt text](https://service-manual.nhs.uk/accessibility/content) to make sure this is right for your image.
+The photograph is treated as decorative, so it is not read out.
 
 The white text on the dark blue panel meets [WCAG AA](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html) contrast. Do not include text within the image.
 
