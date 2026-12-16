@@ -118,7 +118,7 @@ NHSLargeTopAppBarScaffold(
 }
 ```
 
-Show both the icon and the word 'Filter', as research on iOS showed that not all users understand the icon.
+Show both the icon and the word "Filter", as research on iOS showed that not all users understand the icon.
 
 When filters are active, show the number of active filters in brackets.
 
@@ -151,11 +151,11 @@ NHSAppBarButton(
 
 ### Disabled buttons
 
-Set `enabled = false` to show a button that cannot be used yet, for example a 'Send' button before the user has written a message.
+Set `enabled = false` to show a button that cannot be used yet, for example a "Send" button before the user has written a message.
 
 ## Writing for this component
 
-Keep labels short and in sentence case. Use a verb that says what will happen, such as 'Remove' or 'Restore'.
+Keep labels short and in sentence case. Use a verb that says what will happen, such as "Remove" or "Restore".
 
 If an action cannot be undone, ask the user to confirm it first, for example with an [alert dialog](https://m3.material.io/components/dialogs/overview).
 
