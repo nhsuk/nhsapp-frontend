@@ -53,7 +53,7 @@ If a question and its options take up the whole screen, use the question as the 
 
 Place the group inside an `NHSListSection` to show the options in a white card. This is how radios should appear on form pages, and matches how [switches](/android/switch/) and list items are shown. Pass the whole `NHSRadioGroup` as a single item, so TalkBack still reads the options as one group.
 
-Do not select an option by default. This makes sure users actively choose an answer.
+Do not select an option by default. This makes sure users actively choose an answer. Disable the continue button until an option is selected, following the [questions pattern](/patterns/questions/).
 
 ```kotlin { .nhsuk-code--button }
 val options = listOf(
@@ -71,6 +71,7 @@ NHSLargeTopAppBarScaffold(
         NHSPrimaryButton(
             text = "Continue",
             onClick = { /* handle continue */ },
+            enabled = selected != null,
             modifier = Modifier
                 .fillMaxWidth()
                 .navigationBarsPadding()
