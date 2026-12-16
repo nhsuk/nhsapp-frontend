@@ -4,6 +4,7 @@ title: Banner
 section: Android
 subsection: Components
 theme: Components
+discussionID: 720
 ---
 
 The banner is a highly visible, tappable card that draws attention to an important action, such as proving your identity or giving feedback.
