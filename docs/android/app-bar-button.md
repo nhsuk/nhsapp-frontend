@@ -157,7 +157,7 @@ Set `enabled = false` to show a button that cannot be used yet, for example a "S
 
 Keep labels short and in sentence case. Use a verb that says what will happen, such as "Remove" or "Restore".
 
-If an action cannot be undone, ask the user to confirm it first, for example with an [alert dialog](https://m3.material.io/components/dialogs/overview).
+If an action cannot be undone, ask the user to confirm it first, for example with an [alert dialog](/android/alert-dialog/).
 
 Follow the [NHS content guide](https://service-manual.nhs.uk/content) for style, voice and tone.
 
