@@ -16,7 +16,7 @@ Use a profile card to show the user whose profile they are in.
 
 On the home screen, add the profile card to show either the user's own profile or the profile they have switched to.
 
-On every other screen, show the compact acting for card whenever the user has switched to someone else's profile. This means it is always clear whose information they are looking at, not only on the home screen.
+On every other screen, show the compact "Acting for" card whenever the user has switched to someone else's profile. This means it is always clear whose information they are looking at, not only on the home screen.
 
 Do not show a card for the user's own profile on screens other than the home screen.
 
