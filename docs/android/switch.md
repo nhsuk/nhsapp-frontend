@@ -4,6 +4,7 @@ title: Switch
 section: Android
 subsection: Components
 theme: Components
+discussionID: 718
 ---
 
 Switches let users turn a single option on or off. They are built on the [Material 3 switch](https://m3.material.io/components/switch).
