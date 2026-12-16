@@ -233,7 +233,7 @@ Start each row title with a capital letter and do not end it with a full stop.
 
 Keep titles short. Put any explanation in the supporting text.
 
-When rows lead to tasks, start the title with a verb, for example "Change settings".
+When rows lead directly to tasks, start the title with a verb, for example "Change settings".
 
 ## Accessibility
 
