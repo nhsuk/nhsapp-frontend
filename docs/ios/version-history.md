@@ -9,6 +9,32 @@ theme: Get started
 
 A list of changes in each release of the iOS design system.
 
+## 2.3.0 - 11 December 2026
+
+### Requirements
+
+- Minimum deployment target raised to iOS 16. Apps using the design system must now target iOS 16 or later
+
+### New features
+
+#### Styles and modifiers
+
+- [Buttons](/ios/buttons) — added a loading state that shows a spinner next to "Loading" or custom text, announced by VoiceOver
+
+#### Colours
+
+- Added dark warm yellow and pale warm yellow [colours](/ios/colour)
+
+### Changes
+
+- [Colours](/ios/colour) now match the [NHS design system colour palette](https://service-manual.nhs.uk/design-system/styles/colour) in light mode
+- Pale and dark [colours](/ios/colour) now swap in dark mode, so each pale colour uses its matching dark colour and vice versa
+- More types now conform to `Sendable` and `Equatable`, so they can be used in Swift 6 models without warnings
+
+### Fixes
+
+- [Forms](/ios/forms) background now extends into the safe area, including beneath the keyboard
+
 ## 2.2.0 - 20 November 2026
 
 ### New features

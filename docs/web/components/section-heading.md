@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Section heading
-backlogID: 26
+issueID: 26
 section: Web
 subsection: Components
 theme: Archived

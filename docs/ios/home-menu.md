@@ -1,6 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Home menu
+discussionID: 708
 section: iOS
 subsection: Components
 theme: Components

@@ -19,6 +19,8 @@ Find out how to [add the design system to your app](/android/installing/).
 
 Find out how to [install a test app from Google Play](/android/install-test-app/).
 
+Find out how to [test a prototype app](/android/testing-prototype-app/).
+
 Read about [how we use default controls in the Android app](/android/use-default-controls/).
 
 Use the [NHS app patterns](/patterns/) alongside the Android guidance, and read about [accessibility in the Android app](/accessibility/android/).
