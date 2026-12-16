@@ -8,7 +8,7 @@ theme: Components
 
 Lists show a group of tappable rows in a single column.
 
-![Screenshot of a list with 3 white rows, Amoxicillin, Atorvastatin and Cetirizine, grouped into one block with rounded outer corners](/assets/images/android/list-basic.png)
+![Screenshot of a list with 3 rows, Amoxicillin, Atorvastatin and Cetirizine, grouped into one block with rounded outer corners](/assets/images/android/list-basic.png)
 
 ## When to use
 
