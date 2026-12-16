@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Timeline
 description: Use timelines to help people understand a process and what will happen next.
-backlogID: 28
+issueID: 28
 section: Web
 subsection: Components
 theme: Components
