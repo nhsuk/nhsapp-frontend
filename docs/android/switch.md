@@ -69,7 +69,7 @@ NHSListSection(
 
 ### Questions with more than one answer
 
-Do not use switches to answer a question, such as "Which symptoms do you have?". A switch changes a setting as soon as the user taps it. When users choose more than one answer and then confirm with a button such as "Continue", use [checkboxes](/android/checkboxes/) instead.
+Do not use switches to answer a question, such as "Which symptoms do you have?". A switch changes a setting as soon as the user taps it. When users choose more than one answer and then confirm with a button such as "Continue", use checkboxes instead.
 
 ### Switch with a subtitle
 
