@@ -9,6 +9,8 @@ The NHS App design system helps us learn from each other, share knowledge and re
 
 Anyone can contribute. You just need a GitHub account.
 
+If you've designed a new component, variant or pattern that other teams could use, find out [how to take it from prototype to design system](/community/prototype-to-design-system/).
+
 ## How to use GitHub
 
 GitHub is an online platform. We use it for community collaboration and hosting code.

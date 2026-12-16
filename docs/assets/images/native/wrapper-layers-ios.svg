@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="wl-title wl-desc" font-family="Frutiger W01, Arial, Helvetica, sans-serif">
+  <title id="wl-title">How NHS app components for iOS are layered on top of SwiftUI controls</title>
+  <desc id="wl-desc">Three stacked layers. At the bottom, and widest, is iOS and SwiftUI, which provide behaviour, accessibility, gestures and system settings. In the middle is the NHS app design system, which adds NHS colour, typography and small, deliberate changes. At the top, and smallest, is your screen, where your team adds content and the user journey.</desc>
+  <rect width="720" height="330" fill="#f0f4f5"/>
+
+  <!-- Layer 3: your screen -->
+  <rect x="190" y="24" width="340" height="76" rx="10" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="360" y="56" text-anchor="middle" font-size="19" font-weight="700" fill="#212b32">Your screen</text>
+  <text x="360" y="82" text-anchor="middle" font-size="16" fill="#4c6272">Content and the user journey</text>
+
+  <!-- Layer 2: NHS design system -->
+  <rect x="110" y="116" width="500" height="76" rx="10" fill="#005eb8"/>
+  <text x="360" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">NHS app design system</text>
+  <text x="360" y="174" text-anchor="middle" font-size="16" fill="#ffffff">NHS colour, typography and small, deliberate changes</text>
+
+  <!-- Layer 1: platform -->
+  <rect x="30" y="208" width="660" height="96" rx="10" fill="#003087"/>
+  <text x="360" y="242" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">iOS</text>
+  <text x="360" y="268" text-anchor="middle" font-size="16" fill="#ffffff">SwiftUI</text>
+  <text x="360" y="290" text-anchor="middle" font-size="16" fill="#ffffff">Behaviour, accessibility, gestures and system settings</text>
+</svg>

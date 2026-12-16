@@ -10,6 +10,8 @@ themeOrder: 1
 sectionCaption: Contributing
 ---
 
+Find out [how a component or pattern goes from prototype to design system](/community/prototype-to-design-system/).
+
 Check what components and patterns are in progress using the [NHS App components and patterns backlog](https://github.com/orgs/nhsuk/projects/8).
 
 ## If your idea is on the backlog

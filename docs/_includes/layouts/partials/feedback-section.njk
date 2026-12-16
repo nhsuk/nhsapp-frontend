@@ -1,15 +1,14 @@
-{% set isComponent = subsection == "Components" %}
-{% set isStyle = subsection == "Styles" %}
-{% set isHelpPattern = theme == "Help users to" %}
-{% set feedbackSubject = "this pattern" %}
+{% if discussionID or issueID %}
+  {% if subsection == "Components" %}
+    {% set feedbackSubject = "this component" %}
+  {% elif subsection == "Styles" %}
+    {% set feedbackSubject = "these styles" %}
+  {% elif subsection == "Patterns" %}
+    {% set feedbackSubject = "this pattern" %}
+  {% else %}
+    {% set feedbackSubject = "this page" %}
+  {% endif %}
 
-{% if isComponent %}
-  {% set feedbackSubject = "this component" %}
-{% elif isStyle %}
-  {% set feedbackSubject = "these styles" %}
-{% endif %}
-
-{% if backlogID and (isComponent or isStyle or isHelpPattern) %}
   <h2>Help improve {{ feedbackSubject }}</h2>
 
   <p>The NHS App design system team would like to hear:</p>
@@ -19,6 +18,12 @@
     <li>any feedback you have about its usage, for example accessibility or ideas for improvement</li>
   </ul>
 
-  <p>Add these comments to the <a href="https://github.com/nhsuk/nhsapp-frontend/issues/{{ backlogID }}">'{{ title }}' discussion on GitHub</a>.</p>
+  {% if discussionID %}
+    {% set feedbackUrl = "https://github.com/nhsuk/nhsapp-frontend/discussions/" + discussionID %}
+  {% else %}
+    {% set feedbackUrl = "https://github.com/nhsuk/nhsapp-frontend/issues/" + issueID %}
+  {% endif %}
+
+  <p>Add these comments to the <a href="{{ feedbackUrl }}">'{{ title }}' discussion on GitHub</a>.</p>
 
 {% endif %}
