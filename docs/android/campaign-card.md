@@ -4,6 +4,7 @@ title: Campaign card
 section: Android
 subsection: Components
 theme: Components
+discussionID: 721
 ---
 
 The campaign card is a tappable card that helps users learn about a public health campaign.
