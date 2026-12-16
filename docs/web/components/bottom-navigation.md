@@ -2,7 +2,7 @@
 layout: layouts/docs.njk
 title: Bottom navigation
 description: The bottom navigation helps users return to the homepage or move to a hub page.
-backlogID: 53
+issueID: 53
 section: Web
 subsection: Components
 theme: Components

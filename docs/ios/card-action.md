@@ -1,6 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Card action
+discussionID: 709
 section: iOS
 subsection: Components
 theme: Components
