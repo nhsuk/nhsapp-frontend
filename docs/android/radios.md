@@ -31,6 +31,8 @@ Radios are built on the [Material 3 radio button](https://developer.android.com/
 
 ![Screenshot of 3 radio options with grey rings and no option selected: 'By text message', 'By email' and 'By phone call'.](/assets/images/android/radio-unselected.png)
 
+The radio shows whether an option is selected:
+
 - a selected option has a blue ring with a filled blue dot
 - an unselected option has a grey ring
 
