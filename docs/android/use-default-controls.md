@@ -65,7 +65,7 @@ Most components are built in the first 2 ways:
 
 - [buttons](/android/buttons/) use Material 3 buttons with NHS colours and sizes
 - [switches and switch rows](/android/switch/) use the Material 3 switch
-- radio groups use Material 3 radio buttons
+- [radio groups](/android/radios/) use Material 3 radio buttons
 - checkbox rows use the Material 3 checkbox
 - small, medium and large top app bars use the Material 3 top app bars
 - [typography](/android/typography/) uses the Material 3 type scale in the NHS font, set by the theme
