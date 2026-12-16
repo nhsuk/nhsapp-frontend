@@ -39,7 +39,7 @@ Each row can have:
 - an icon at the start
 - a badge, or a value, at the end
 
-Tapping a row plays the standard Android click sound and shows the Material ripple, clipped to the row's shape.
+Tapping a row plays the standard Android click sound and shows the [Material ripple](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/migrate-indication-ripple), clipped to the row's shape.
 
 Rows do not show a chevron. On Android, the whole row looking tappable is enough to show that it leads somewhere.
 
@@ -97,7 +97,7 @@ Write section titles in sentence case and keep them short.
 
 ### Rows with icons
 
-Use `customIcon` to show an icon in a pale blue circle at the start of the row. Use filled Material Symbols, as in the NHS app's home screen.
+Use `customIcon` to show an icon in a pale blue circle at the start of the row. Use filled [Material Symbols](https://fonts.google.com/icons), as in the NHS app's home screen.
 
 Use `supportingText` to explain where the row leads. Use `badge` to show a count, such as the number of unread messages.
 
