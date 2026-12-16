@@ -1,7 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Version history
-order: 5
+order: 6
 section: iOS
 subsection: Get started
 theme: Get started
