@@ -4,6 +4,7 @@ title: Radios
 section: Android
 subsection: Components
 theme: Components
+discussionID: 719
 ---
 
 Use radios when users need to choose 1 answer from a list.
