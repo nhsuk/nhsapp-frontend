@@ -97,6 +97,8 @@ To run your prototype, choose a device from the device list in the Android Studi
 
 You can [create a virtual device in the Android emulator](https://developer.android.com/studio/run/managing-avds) using the Device Manager, or [run the app on an Android phone or tablet](https://developer.android.com/studio/run/device) connected by USB or Wi-Fi. To use a real device, you’ll need to turn on developer options and USB or wireless debugging on it first.
 
+For more details on how to test on your device: [Testing Prototype App](/android/testing-prototype-app/).
+
 ## Sharing your prototype
 
 To share your prototype with other people so they can try it on their own Android phone or tablet, you can upload it to Google Play for internal testing. People you invite can then [install the test app from Google Play](/android/install-test-app/).
