@@ -58,13 +58,13 @@ In Jetpack Compose, you change how controls look mainly through the Material the
 The design system uses 3 approaches:
 
 1. **Set NHS colours, typography and shapes in the theme.** The NHS app theme applies these to every standard Material 3 component on the screen.
-2. **Wrap a Material 3 component with NHS defaults.** For example, the NHS switch is a Material 3 switch with NHS colours, and the NHS switch row adds a label and makes the whole row tappable.
+2. **Wrap a Material 3 component with NHS defaults.** For example, the [NHS switch](/android/switch/) is a Material 3 switch with NHS colours, and the NHS switch row adds a label and makes the whole row tappable.
 3. **Create a new component for something Material 3 does not have.** For example, the banner card and the information card.
 
 Most components are built in the first 2 ways:
 
 - [buttons](/android/buttons/) use Material 3 buttons with NHS colours and sizes
-- switches and switch rows use the Material 3 switch
+- [switches and switch rows](/android/switch/) use the Material 3 switch
 - radio groups use Material 3 radio buttons
 - checkbox rows use the Material 3 checkbox
 - small, medium and large top app bars use the Material 3 top app bars

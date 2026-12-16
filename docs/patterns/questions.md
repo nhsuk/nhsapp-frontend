@@ -42,7 +42,7 @@ Use a back button to let users return to the previous question, and a close butt
 
 Unlike the pattern for web, for native apps the button should appear disabled (grey) until the question has been answered and the user can progress.
 
-For closed questions using [toggles](/ios/toggle/) or [pickers ](/ios/picker/) (iOS), or switches and radio groups (Android), this means that the button would be disabled until at least 1 option has been selected.
+For closed questions using [toggles](/ios/toggle/) or [pickers ](/ios/picker/) (iOS), or [switches](/android/switch/) and radio groups (Android), this means that the button would be disabled until at least 1 option has been selected.
 
 For open questions using text inputs, this means that the button would be disabled until at least 1 character has been entered.
 
