@@ -1,6 +1,6 @@
 ---
 layout: layouts/docs.njk
-title: Switch
+title: Switches
 section: Android
 subsection: Components
 theme: Components
