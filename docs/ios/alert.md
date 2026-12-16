@@ -1,6 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Alerts
+discussionID: 712
 section: iOS
 subsection: Components
 theme: Components

@@ -1,6 +1,7 @@
 ---
 layout: layouts/docs.njk
 title: Profile card
+discussionID: 710
 section: iOS
 subsection: Components
 theme: Components
